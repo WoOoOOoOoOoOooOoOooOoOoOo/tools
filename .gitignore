@@ -1,0 +1,23 @@
+# Logs & temp files
+*.log
+*.bak*
+*.tmp
+*.swp
+
+# Private credentials, tokens, keys & personal configs
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+*password*
+*passwd*
+*credential*
+*private*
+id_rsa*
+id_ed25519*
+config.json
+auth.json
