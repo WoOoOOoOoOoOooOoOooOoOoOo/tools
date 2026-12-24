@@ -1,9 +1,12 @@
 # tools
-A modular collection of Termux Bash tools, multi-language OCR utilities (`eng+ukr+rus`), alias managers, and add-ons.
+A modular collection of Termux Bash tools, project suites, multi-language OCR utilities (`eng+ukr+rus`), and alias managers.
 
-## Structure
-* `addons/` — Core scripts, Termux:Widget backups, and custom project suites ([View Addons](https://github.com))
-  * `addons-manager.sh` — Scaffold new mini-scripts (`sh`, `py`, `pl`, `js`), full project suites, Termux:Widget buttons, fetch remote URLs, and push to GitHub.
-  * `bash-aliases.sh` — Master `aliases` CLI with wildcard/regex search, GitHub `.bash_aliases` search, safe comment-out removal, and auto-updating cheatsheet.
-  * `git-sync.sh` — Automated pull/commit/push sync script.
-* `CHEATSHEET.md` — Auto-generated reference of active aliases and functions.
+## Project Suites (`addons/`)
+1. **`ocr-vault/`** — Multi-language (`eng+ukr+rus`) screenshot & document OCR scanner with searchable Markdown archive and auto-clipboard copy (`ocr-vault`).
+2. **`net-kit/`** — Network diagnostics, Wi-Fi status, TCP port scanner, local Wi-Fi HTTP file server, and SSH public key viewer (`net-kit`).
+3. **`media-kit/`** — Media downloader, MP3 extractor, H.264 video compressor, GIF maker, and `ffprobe` inspector (`media-kit`).
+
+## Core Utilities (`addons/`)
+- `addons-manager.sh` (`addons-manager`) — Interactive menu & CLI to scaffold scripts, suites, and `Termux:Widget` buttons.
+- `bash-aliases.sh` (`aliases`) — Master alias & function manager with plain/wildcard/regex search, GitHub search, safe comment-out removal, and auto-updating `CHEATSHEET.md`.
+- `git-sync.sh` (`git-sync`) — Privacy-guarded automated pull/commit/push sync script.
