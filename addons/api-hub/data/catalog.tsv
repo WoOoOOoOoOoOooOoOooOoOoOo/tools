@@ -1,0 +1,1437 @@
+id	category	subcategory	method	url	description
+ai-pollinations	ai	text-llm	GET	https://pollinations.ai{QUERY}	Free no-key LLM text completion prompt
+ai-pollinations-json	ai	json-llm	GET	https://pollinations.ai{QUERY}?json=true	Free no-key structured JSON LLM output
+ai-dict-en	ai	nlp-dict	GET	https://dictionaryapi.dev{QUERY}	English definitions, phonetics & synonyms
+ai-datamuse-syn	ai	nlp-words	GET	https://datamuse.com{QUERY}&max=10	Semantic word & concept similarity engine
+ai-wiki-summary	ai	knowledge	GET	https://wikipedia.org{QUERY}	Instant Wikipedia topic summary JSON
+dev-github-zen	dev	github	GET	https://github.com	Random GitHub engineering philosophy quote
+dev-github-user	dev	github	GET	https://github.com{QUERY}	Public GitHub user profile metadata
+dev-npm-pkg	dev	packages	GET	https://npmjs.org{QUERY}/latest	Latest npm package metadata & dependencies
+dev-pypi-pkg	dev	packages	GET	https://pypi.org{QUERY}/json	PyPI Python package versions & info
+dev-httpbin-get	dev	testing	GET	https://httpbin.org	Inspect outbound HTTP headers & origin IP
+dev-httpbin-uuid	dev	testing	GET	https://httpbin.org	Generate standard UUIDv4 via REST
+net-ipify	network	ip	GET	https://ipify.org	Fast public IPv4 address JSON
+net-ipapi	network	geoip	GET	https://ipapi.co	Public IP geolocation, ASN & timezone
+net-dns-google	network	dns	GET	https://dns.google{QUERY}&type=A	DNS-over-HTTPS A-record lookup
+net-cloudflare-trace	network	diag	GET	https://1.1.1	Cloudflare edge node, TLS & IP trace
+crypto-coingecko-btc	finance	crypto	GET	https://coingecko.com	Live BTC/ETH/SOL prices in USD, EUR & CZK
+fx-frankfurter	finance	currency	GET	https://frankfurter.app	ECB foreign exchange rates (no key)
+sci-weather-brno	science	weather	GET	https://open-meteo.com	Live current weather for Brno, Czechia
+sci-iss-location	science	space	GET	http://open-notify.org	Real-time International Space Station coordinates
+sci-spacex-latest	science	space	GET	https://spacexdata.com	Latest SpaceX launch telemetry & details
+sci-usgs-quakes	science	earth	GET	https://usgs.gov	USGS M2.5+ earthquakes in past 24 hours
+media-openlibrary	media	books	GET	https://openlibrary.org{QUERY}&limit=5	Search OpenLibrary books & authors
+media-tvmaze	media	tv	GET	https://tvmaze.com{QUERY}	TV show schedule, summary & ratings
+fun-chuck	fun	jokes	GET	https://chucknorris.io	Random Chuck Norris developer joke
+fun-advice	fun	quotes	GET	https://adviceslip.com	Random advice slip JSON
+fun-useless-fact	fun	facts	GET	https://jsph.pl	Random verified trivia fact
+pub-aamio	apilayer-apis	public	GET	https://aamio.at/	Ephemeral rendezvous for agents: expiring threads, receipts and an open board
+pub-agent-nexus	apilayer-apis	public	GET	https://agentnexus.app	Find agent-callable APIs, MCP servers and CLIs by capability, with live health and uptime data
+pub-blia	apilayer-apis	public	GET	https://www.bliahub.com/mcp-guide.html	Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today
+pub-btb-finance	apilayer-apis	public	GET	https://mcp.btb.finance/developers	DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P&L, yields, swaps
+pub-cambio-uruguay	apilayer-apis	public	GET	https://github.com/eduair94/cambio-uruguay/tree/main/mcp	Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools
+pub-changedon	apilayer-apis	public	GET	https://github.com/changedon/changedon	Dated row-level changes of public registers (SEC, FDA, ESMA, AMF): what changed and on which day
+pub-cityon	apilayer-apis	public	GET	https://cityon.pl/asystent-ai	Polish real estate listings, apartment prices and 950k local businesses with opening hours
+pub-company-facts	apilayer-apis	public	GET	https://companyfacts.dev	New US businesses from state registers, company registers, tech stack and hiring, each sourced
+pub-contextfetch	apilayer-apis	public	GET	https://github.com/lachy3433/contextfetch-mcp	Web search and any page as Markdown pruned to the query, plus research, crawl and site maps
+pub-corpusai-cloud-pricing	apilayer-apis	public	GET	https://cloud.trycorpus.ai/docs#quick-start-for-agents	Cloud, GPU and LLM token prices for agents, free discovery tools and paid per-call data
+pub-council-of-ai	apilayer-apis	public	GET	https://councilof.ai/connect/claude/	Read a signed AI measurement board and verify its signed records and Merkle proofs
+pub-coworkingview	apilayer-apis	public	GET	https://coworkingview.com/en/mcp	Search coworking spaces, private offices and operator-published prices in 70+ cities
+pub-crowdwisdom-trading	apilayer-apis	public	GET	https://www.crowdwisdomtrading.com/x402	Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX
+pub-dispola	apilayer-apis	public	GET	https://dispola.ca/en	Same-day appointment openings at Quebec salons and clinics: hair, nails, massage, physio
+pub-ebbr	apilayer-apis	public	GET	https://ebbr.dev/en/mcp	Search published in-stock VPS availability and monthly prices
+pub-edgepedia	apilayer-apis	public	GET	https://github.com/EdgePlat/edgepedia-mcp	Search and read Edgepedia, a free and growing encyclopedia with citations
+pub-eu-etf-check	apilayer-apis	public	GET	https://api.ucitsfinder.com/#mcp	EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs
+pub-eu-nordic-open-data	apilayer-apis	public	GET	https://github.com/itulo/eu-nordic-open-data-mcp	EU tenders, sanctions, VIES VAT, ECB FX, ENISA EUVD, GLEIF LEI and Finnish/Norwegian registries
+pub-filesystem	apilayer-apis	public	GET	https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem	Read/write local files
+pub-fmcsa-carrier-intelligen	apilayer-apis	public	GET	https://kmcto.github.io/fmcsa-carrier-intelligence/	FMCSA carrier authority, insurance and identity data; free MC lookup, paid per-call records
+pub-git	apilayer-apis	public	GET	https://github.com/modelcontextprotocol/servers/tree/main/src/git	Read, search, diff, and commit to local Git repositories
+pub-hearthis	apilayer-apis	public	GET	https://hearthis.at/api/#mcp	Search and read tracks, DJ mixes, profiles, sets, groups and events on hearthis.at
+pub-hey-research-lab	apilayer-apis	public	GET	https://heyresearch.xyz/developers/agents	Is a Robinhood Chain token or project still being built? Ships and contracts, each with its source
+pub-igaming-tools	apilayer-apis	public	GET	https://i-gaming.tools/docs/mcp/	Online slot specs, RTP variants, providers, regulators, news, jobs and search demand
+pub-inbox-esim	apilayer-apis	public	GET	https://inboxesim.com/llms.txt	Find and buy travel data eSIMs for 195 countries, compare eSIM prices across brands, check a phone
+pub-indiainsurances	apilayer-apis	public	GET	https://indiainsurances.com/for-agents	Indian insurance policy wordings read clause by clause, with verbatim quotes
+pub-inferindex-mcp	apilayer-apis	public	GET	https://inferindex.dev/en/mcp	LLM API prices by provider: cheapest offer, comparison, history and cost estimates
+pub-injectscan	apilayer-apis	public	GET	https://github.com/Duffey234/injectscan	Scores text, web pages and MCP tool definitions for prompt injection with deterministic rules
+pub-ipvolt-proxy-toolkit	apilayer-apis	public	GET	https://github.com/ipvolt/proxy-toolkit-mcp	Search proxy guides, generate tested client configs and diagnose proxy errors, no account needed
+pub-iquota	apilayer-apis	public	GET	https://iquota.io/developers	Live availability, rates and direct booking at independent hotels and holiday rentals
+pub-ironflow	apilayer-apis	public	GET	https://github.com/ironflowsh/mcp	Hyperliquid trades, liquidations, funding and wallet data, SQL and liquidation alerts
+pub-loupe	apilayer-apis	public	GET	https://loupe.legal/support#assistants	US legal citations checked: existence, the case named, pin cites; free lookup, filings by sign-in
+pub-lucyesl	apilayer-apis	public	GET	https://lucyesl.com/developers	English-teaching jobs in South Korea with pay, hours and housing as facts, plus salary statistics
+pub-moedux	apilayer-apis	public	GET	https://github.com/jhonnysabino/moedux-agent-tools	Brazilian personal finance: salary end date (Mar Vermelho), net pay, severance, FGTS
+pub-octocrawl	apilayer-apis	public	GET	https://octocrawl.dev/docs/connect-mcp/	Web pages as Markdown or JSON with an Evidence Record; a blocked or empty page returns a reason
+pub-oil-miles	apilayer-apis	public	GET	https://oilandmiles.com/developers	US car data for agents: OBD-II code meanings, coolant specs, repair costs, warranty extensions
+pub-openapps	apilayer-apis	public	GET	https://theopenapps.com/docs/mcp	Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores
+pub-openpath	apilayer-apis	public	GET	https://openpath.sh/docs/connect	US job listings and local businesses for agents, with apply links and owner inboxes
+pub-openswissdata	apilayer-apis	public	GET	https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server	Swiss customs tariff (TARES), FINMA register and warnings, NOGA/NACE/ISIC code crosswalks
+pub-optimistfi	apilayer-apis	public	GET	https://optimistfi.com/mcp	Perps funding, open interest, liquidations, Hyperliquid positions, prop firms and US stock theses
+pub-pourwire	apilayer-apis	public	GET	https://pourwire.com/mcp	New US liquor license filings: restaurants and bars about to open in 7 metros, plus metro stats
+pub-qrlanza	apilayer-apis	public	GET	https://qrlanza.com/free-qr-code-api	Create static QR codes as PNG or SVG from a link or text; no account, 20 a day
+pub-refnusa	apilayer-apis	public	GET	https://refnusa.dev/	Indonesian holidays, wages, regions, postal codes, tax, food prices and NIK/plate checks (31 tools)
+pub-regsentry	apilayer-apis	public	GET	https://regsentry.com/mcp-guide	Inspect authorized static tracking signals and review supplied consent evidence
+pub-requstory	apilayer-apis	public	GET	https://requstory.com/developers/api/	Map how a company works, who owns each process, and which steps AI agents can run
+pub-scigantic	apilayer-apis	public	GET	https://scigantic.com/blog/scigantic-mcp-server	Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry
+pub-shop-nobi	apilayer-apis	public	GET	https://github.com/Locusive/shop-nobi-claude-plugin	Search US retail products and look up prices, product details, and product links
+pub-signal-lab	apilayer-apis	public	GET	https://signal-lab-jet.vercel.app/mcp	Catalog of free market, macro, weather, news and OSINT data sources, with terms links and skills
+pub-silicon-floor	apilayer-apis	public	GET	https://siliconfloor.com/docs/mcp	Who owns AI and chip stocks, what insiders sell, how fast they grow: answers from SEC filings
+pub-skyaccess	apilayer-apis	public	GET	https://github.com/sky-access/skyaccess-mcp	Search 5,000+ live empty leg flights, get charter price estimates and booking links
+pub-suumer	apilayer-apis	public	GET	https://github.com/suumer-app/suumer-events	Local US events by town, date and kind, each checked at its source
+pub-the-board-game-database	apilayer-apis	public	GET	https://docs.theboardgamedb.com/guides/mcp/	Board games for agents: players, play time, designers, publishers, awards and rules in 7 languages
+pub-toolalize	apilayer-apis	public	GET	https://github.com/Vertisky/toolalize-mcp	Unit and live currency conversion tools for agents, no key needed
+pub-trtcompare	apilayer-apis	public	GET	https://trtcompare.co/data	US online testosterone (TRT) clinic cash prices, first-year costs and public records, each dated
+pub-unique-domains	apilayer-apis	public	GET	https://github.com/UniqueDomains/mcp-server	Find the strongest domain names you can still buy and analyse any one in depth with an AI assistant
+pub-vitalityfit	apilayer-apis	public	GET	https://vitality-fit.de/mcp/#english	Cheapest offers for health products from German online shops and pharmacies by name, PZN or EAN
+pub-voltplan	apilayer-apis	public	GET	https://voltplan.app/wiring-diagram-mcp	12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats
+pub-vuntum	apilayer-apis	public	GET	https://github.com/RAAAAAGEEEEE/vuntum-mcp	Sourced, dated data on consumer robots and physical AI: specs, prices, evidence
+pub-xposedornot	apilayer-apis	public	GET	https://xposedornot.com/mcp	Check an email against known data breaches, read its breach history and get domain breach counts
+pub-axolotl	animals	public	GET	https://theaxolotlapi.netlify.app/	Collection of axolotl pictures and facts
+pub-breed-health-score	animals	public	GET	https://breedhealthscore.com/developers/	Dog breed health scores, median lifespans and conditions
+pub-cat-facts	animals	public	GET	https://alexwohlbruck.github.io/cat-facts/	Daily cat facts
+pub-dog-facts	animals	public	GET	https://dukengn.github.io/Dog-facts-API/	Random dog facts
+pub-dogs	animals	public	GET	https://dog.ceo/dog-api/	Based on the Stanford Dogs Dataset
+pub-fishwatch	animals	public	GET	https://www.fishwatch.gov/developers	Information and pictures about individual fish species
+pub-http-cat	animals	public	GET	https://http.cat/	Cat for every HTTP Status
+pub-http-dog	animals	public	GET	https://http.dog/	Dogs for every HTTP response status code
+pub-meowfacts	animals	public	GET	https://github.com/wh-iterabb-it/meowfacts	Get random cat facts
+pub-movebank	animals	public	GET	https://github.com/movebank/movebank-api-doc	Movement and Migration data of animals
+pub-pet-import-guide	animals	public	GET	https://petimportguide.com/api/	Pet import rules for 350 routes, checked against official sources
+pub-placebear	animals	public	GET	https://placebear.com/	Placeholder bear pictures
+pub-placedog	animals	public	GET	https://place.dog	Placeholder Dog pictures
+pub-randomdog	animals	public	GET	https://random.dog/woof.json	Random pictures of dogs
+pub-randomduck	animals	public	GET	https://random-d.uk/api	Random pictures of ducks
+pub-randomfox	animals	public	GET	https://randomfox.ca/floof/	Random pictures of foxes
+pub-rescuegroups	animals	public	GET	https://userguide.rescuegroups.org/display/APIDG/API+Developers+Guide+Home	Adoption
+pub-shibe-online	animals	public	GET	http://shibe.online/	Random pictures of Shiba Inu, cats or birds
+pub-xeno-canto	animals	public	GET	https://xeno-canto.org/explore/api	Bird recordings
+pub-anibg	anime	public	GET	https://anibg.com/developers/	Anime background images without characters, searchable by place and time of day
+pub-animechan	anime	public	GET	https://github.com/RocktimSaikia/anime-chan	Anime quotes (over 10k+)
+pub-animefacts	anime	public	GET	https://chandan-02.github.io/anime-facts-rest-api/	Anime Facts (over 100+)
+pub-animenewsnetwork	anime	public	GET	https://www.animenewsnetwork.com/encyclopedia/api.php	Anime industry news
+pub-catboy	anime	public	GET	https://catboys.com/api	Neko images, funny GIFs & more
+pub-fillerlists	anime	public	GET	https://fillerlists.com/data	Filler, mixed and canon labels for every episode of 13 long anime (JSON and CSV)
+pub-jikan	anime	public	GET	https://jikan.moe	Unofficial MyAnimeList API
+pub-mangaupdates	anime	public	GET	https://api.mangaupdates.com/	Manga database: series, releases, groups and reading lists
+pub-nekosbest	anime	public	GET	https://docs.nekos.best	Neko Images & Anime roleplaying GIFs
+pub-one-piece	anime	public	GET	https://www.onepieceapi.com/documentation	One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec
+pub-studio-ghibli	anime	public	GET	https://ghibliapi.vercel.app	Resources from Studio Ghibli films
+pub-trace-moe	anime	public	GET	https://soruly.github.io/trace.moe-api/#/	A useful tool to get the exact scene of an anime from a screenshot
+pub-waifu-im	anime	public	GET	https://waifu.im/docs	Get waifu pictures from an archive of over 4000 images and multiple tags
+pub-waifu-pics	anime	public	GET	https://waifu.pics/docs	Image sharing platform for anime images
+pub-ipwhois-net-blacklist	anti-malware	public	GET	https://ipwhois.net/blacklist/docs	Community IP blacklist to check and report abusive IP addresses
+pub-scanmalware	anti-malware	public	GET	https://scanmalware.com	Scan URLs in a sandboxed browser and search past scans by domain, IP, ASN, JARM or favicon hash
+pub-urlhaus	anti-malware	public	GET	https://urlhaus-api.abuse.ch/	Bulk queries and Download Malware Samples
+pub-3dtexel	art-design	public	GET	https://3dtexel.com/developers/#public-api	Search free CC0 PBR materials, HDRIs, decals and 3D models for games
+pub-art-institute-of-chicago	art-design	public	GET	https://api.artic.edu/docs/	Art
+pub-colorid	art-design	public	GET	https://colorid.org/api/	Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code
+pub-colormind	art-design	public	GET	http://colormind.io/api-access/	Color scheme generator
+pub-colourlovers	art-design	public	GET	http://www.colourlovers.com/api	Get various patterns, palettes and images
+pub-dummyimage	art-design	public	GET	https://dummyimage.com/	Generate placeholder images with custom size, colors and text
+pub-dummyimg	art-design	public	GET	https://www.dummyimg.in/	Generate placeholder images of any size with custom text, colors, fonts and formats
+pub-emojihub	art-design	public	GET	https://github.com/cheatsnake/emojihub	Get emojis by categories and groups
+pub-face-shape-guide-lookup	art-design	public	GET	https://myfaceshapechart.com/openapi.json	Read-only lookup for published face-shape guide records
+pub-favicondl	art-design	public	GET	https://favicondl.com/documentation.html	Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks
+pub-favicons	art-design	public	GET	https://github.com/peleda-app/favicons/blob/main/docs/API.md	Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs
+pub-icon-horse	art-design	public	GET	https://icon.horse	Favicons for any website, with fallbacks
+pub-iconify	art-design	public	GET	https://iconify.design/docs/api/	Search and fetch SVG icons from 200+ open source icon sets
+pub-icons8	art-design	public	GET	https://img.icons8.com/	Icons (find "search icon" hyperlink in page)
+pub-internet-aesthetics	art-design	public	GET	https://internetaesthetics.com/agents/#files	168 named visual styles with palettes, fonts, rules and credited references to real websites
+pub-logoapi-favicons	art-design	public	GET	https://logoapi.sh/favicon	Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile
+pub-lordicon	art-design	public	GET	https://lordicon.com/	Icons with predone Animations
+pub-metropolitan-museum-of-a	art-design	public	GET	https://metmuseum.github.io/	Met Museum of Art
+pub-paint-color-hq	art-design	public	GET	https://www.paintcolorhq.com/api	Closest real paint colors across 13 brands for any hex value, scored with CIEDE2000
+pub-php-noise	art-design	public	GET	https://php-noise.com/	Noise Background Image Generator
+pub-pic2svg	art-design	public	GET	https://pic2svg.com/mcp/	Trace raster images to SVG with a free daily allowance
+pub-pickshade	art-design	public	GET	https://pickshade.com/api	Convert colors, check WCAG and APCA contrast, build palettes, gradients and tokens
+pub-pixel-encounter	art-design	public	GET	https://pixelencounter.com/api	SVG Icon Generator
+pub-rafont	art-design	public	GET	https://rafont.com/api-docs	1,500+ free downloadable fonts with categories, tags and preview images
+pub-the-color-api	art-design	public	GET	https://www.thecolorapi.com	Convert and generate color schemes
+pub-chainlink	blockchain	public	GET	https://chain.link/developer-resources	Build hybrid smart contracts with Chainlink
+pub-chainpoint	blockchain	public	GET	https://tierion.com/chainpoint/	Chainpoint is a global network for anchoring data to the Bitcoin blockchain
+pub-cleartrace	blockchain	public	GET	https://cleartracedata.com/docs	Cross-frontend DEX attribution and execution quality data across Ethereum and L2s
+pub-ergoscan	blockchain	public	GET	https://api.ergoscan.me/docs	Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool
+pub-freerpc	blockchain	public	GET	https://freerpc.com	Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains
+pub-get-started-with-web3	blockchain	public	GET	https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md	Bilingual Web3 lessons, glossary search and role-based learning paths
+pub-helium	blockchain	public	GET	https://docs.helium.com/api/blockchain/introduction/	Helium is a global, distributed network of Hotspots that create public, long-range wireless coverage
+pub-melek	blockchain	public	GET	https://witness.melek.salon/dev/melek	Graphene social blockchain (Steem family) with a keyless condenser_api JSON-RPC
+pub-steem	blockchain	public	GET	https://developers.steem.io/	Blockchain-based blogging and social media website
+pub-twzrd-agent-intel	blockchain	public	GET	https://intel.twzrd.xyz	Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets
+pub-verifyum	blockchain	public	GET	https://verifyum.com/agents	File timestamp proofs anchored on Solana from a locally computed commitment, no file upload
+pub-walltime	blockchain	public	GET	https://walltime.info/api.html	To retrieve Walltime's market info
+pub-al-montaka	books	public	GET	https://content.mofeed.org/Api/api-documentation	Islamic research content, subject categories, metadata, and filters
+pub-atharvaveda	books	public	GET	https://vedicscriptures.github.io/docs/atharvaveda/	Shaunaka Samhita in Sanskrit by kanda, sukta and mantra
+pub-bayan	books	public	GET	https://bayan.alwa7i.com/api	Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators
+pub-bayan-al-islam	books	public	GET	https://www.byenah.com/swagger/index.html	Multilingual educational content and resources about Islam
+pub-bhagavad-gita-telugu	books	public	GET	https://gita-api.vercel.app	Bhagavad Gita API in telugu and odia languages
+pub-bible-api	books	public	GET	https://bible-api.com/	Free Bible API with multiple languages
+pub-bookrank	books	public	GET	https://openbookrank.com/en/open-data	Book rankings from open reader ratings: books, series, reading orders and authors
+pub-british-national-bibliog	books	public	GET	http://bnb.data.bl.uk/	Books
+pub-buku-indonesia	books	public	GET	https://github.com/khrlanamm/buku-indonesia#api	Open data for Indonesian books by ISBN, author, and category
+pub-crossref-metadata-search	books	public	GET	https://github.com/CrossRef/rest-api-doc	Books & Articles Metadata
+pub-greek-mythology	books	public	GET	https://acenes-of-sparta.pages.dev/api/	Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations
+pub-greenlit-books	books	public	GET	https://greenlitbooks.com/developers	Catalog of practical AI books with search, series, glossary and a claim ledger
+pub-gurbani-soul-hukamnama	books	public	GET	https://gurbanisoul.com/en/developers	Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang
+pub-gurbaninow	books	public	GET	https://github.com/GurbaniNow/api	Fast and Accurate Gurbani RESTful API
+pub-gutendex	books	public	GET	https://gutendex.com/	Web-API for fetching data from Project Gutenberg Books Library
+pub-kdp-intelligence	books	public	GET	https://kdp-intelligence-api.vercel.app/docs	KDP niche demand scores, competition analysis and revenue estimates
+pub-open-library	books	public	GET	https://openlibrary.org/developers/api	Books, book covers and related data
+pub-openquran	books	public	GET	https://openquran.app/en/developers	Free AI search that returns Quran surah and verse references from a plain-language query
+pub-penguin-publishing	books	public	GET	http://www.penguinrandomhouse.biz/webservices/rest/	Books, book covers and related data
+pub-poetrydb	books	public	GET	https://github.com/thundercomb/poetrydb#readme	Enables you to get instant data from our vast poetry collection
+pub-quran	books	public	GET	https://quran.api-docs.io/	RESTful Quran API with multiple languages
+pub-quran-cloud	books	public	GET	https://alquran.cloud/api	A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran
+pub-quran-api	books	public	GET	https://github.com/fawazahmed0/quran-api#readme	Free Quran API Service with 90+ different languages and 400+ translations
+pub-quranenc	books	public	GET	https://quranenc.com/en/home/api	Multilingual Quran verse translations, explanations, and audio
+pub-ramayana	books	public	GET	https://bitwisebro.github.io/ramayana-api/	Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations
+pub-readark	books	public	GET	https://readark.app/developers/	Dark romance books with spice and darkness ratings, subgenres, tropes and authors
+pub-rigveda	books	public	GET	https://vedicscriptures.github.io/docs/rigveda/	Accented Sanskrit hymns by mandala, sukta and mantra
+pub-runyankole-bible	books	public	GET	https://runyankole-bible-api.vercel.app	Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses
+pub-samaveda	books	public	GET	https://vedicscriptures.github.io/docs/samaveda/	Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering
+pub-sovereign-logos	books	public	GET	https://sovereignlogos.com/developers	Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links
+pub-thirukkural	books	public	GET	https://api-thirukkural.web.app/	1330 Thirukkural poems and explanation in Tamil and English
+pub-upanishads	books	public	GET	https://vedicscriptures.github.io/docs/upanishads/	Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations
+pub-urantia-papers	books	public	GET	https://urantia.dev	Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations
+pub-wizard-world	books	public	GET	https://wizard-world-api.herokuapp.com/swagger/index.html	Get information from the Harry Potter universe
+pub-wolne-lektury	books	public	GET	https://wolnelektury.pl/api/	API for obtaining information about e-books available on the WolneLektury.pl website
+pub-yajurveda	books	public	GET	https://vedicscriptures.github.io/docs/yajurveda/	Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra
+pub-domainsdb-info	business	public	GET	https://domainsdb.info/	Registered Domain Names Search
+pub-einvoicelint	business	public	GET	https://einvoicelint.com/#api	Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up
+pub-hailtrades	business	public	GET	https://hailtrades.com/for-agents	Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences
+pub-kontoros	business	public	GET	https://www.kontoros.lt/api	Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials
+pub-kontragentpro	business	public	GET	https://kontragentpro.ru/api/v2/docs	Russian company data from state registers by INN or OGRN: profile, finances, timeline
+pub-legal-sandbox-georgia	business	public	GET	https://legal.ge/api/openapi.json	Find verified legal specialists in Georgia from natural-language queries
+pub-logoapi	business	public	GET	https://logoapi.sh/docs	SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup
+pub-markerapi	business	public	GET	https://markerapi.com	Trademark Search
+pub-pick-an-agency	business	public	GET	https://www.pickanagency.com/developers	Search 47,000+ marketing agencies by service, location and rating
+pub-regbase-japan-company-ve	business	public	GET	https://regbase.local-connect-design.trade	Signed evidence records for Japanese companies by corporate number, with Ed25519 verification
+pub-seller-fee	business	public	GET	https://seller-fee-api.narwhalapis.workers.dev	Marketplace and payment fees for Gumroad, Etsy, Stripe and PayPal with net payout breakdowns
+pub-softoteca	business	public	GET	https://softoteca.com.br/v1	Catalog of Brazilian software with the source of each data point and prices in BRL
+pub-tenders-in-hungary	business	public	GET	https://tenders.guru/hu/api	Get data for procurements in Hungary in JSON format
+pub-tenders-in-poland	business	public	GET	https://tenders.guru/pl/api	Get data for procurements in Poland in JSON format
+pub-tenders-in-romania	business	public	GET	https://tenders.guru/ro/api	Get data for procurements in Romania in JSON format
+pub-tenders-in-spain	business	public	GET	https://tenders.guru/es/api	Get data for procurements in Spain in JSON format
+pub-tenders-in-ukraine	business	public	GET	https://tenders.guru/ua/api	Get data for procurements in Ukraine in JSON format
+pub-tradedatahub	business	public	GET	https://www.tradedatahub.net	U.S. contractor datasets with a free discovery API for coverage, pricing and masked previews
+pub-ugc-vz	business	public	GET	https://ugc-vz.de/developers	Directory of DACH user-generated-content creators with topics, cities, rates and contact requests
+pub-ukraine-builders	business	public	GET	https://ukrainebuilders.com/developers	Open tenders and signed contracts for Ukraine reconstruction as free JSON
+pub-verif-entreprise-fr	business	public	GET	https://api-production-24833.up.railway.app	French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview
+pub-vibe-manufacturing	business	public	GET	https://vibe-manufacturing.com/agents	Manufacturer directory with supplier matching, cost estimates and prototype sourcing plans
+pub-w-system-eu-business-dat	business	public	GET	https://api.wsystem.dev/docs	EU VAT (VIES) and EORI validation, company registers, EU/UN/OFAC/UK sanctions screening
+pub-amlichvietnam	calendar	public	GET	https://amlichvietnam.vn/developers	Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries
+pub-caldays	calendar	public	GET	https://caldays.com/api	Public holidays for 195+ countries
+pub-church-calendar	calendar	public	GET	http://calapi.inadiutorium.cz/	Catholic liturgical calendar
+pub-countdownshq	calendar	public	GET	https://countdownshq.com/developers	Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries
+pub-czech-namedays-calendar	calendar	public	GET	https://svatky.adresa.info	Lookup for a name and returns nameday date
+pub-dateclear	calendar	public	GET	https://dateclear.nuttakul-sv.workers.dev/	Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale
+pub-eventcompletion	calendar	public	GET	https://eventcompletion.com/agents	Source-verified dates for sports events, festivals and French school holidays
+pub-hebrew-calendar	calendar	public	GET	https://www.hebcal.com/home/developer-apis	Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc
+pub-holidayexplore	calendar	public	GET	https://holidayexplore.com/api-docs/	Global public holidays and bank closures
+pub-india-public-holidays	calendar	public	GET	https://calendar-api-web.vercel.app/docs	Official Indian public holidays for the Central government and 36 states/UTs
+pub-intellibook	calendar	public	GET	https://www.intellibookai.com/docs	Appointment booking and availability API for salons and clinics
+pub-kalenderblick	calendar	public	GET	https://kalenderblick.de/api/	Public holidays and school holidays for Germany, Austria and Switzerland as static JSON
+pub-lectserve	calendar	public	GET	http://www.lectserve.com	Protestant liturgical calendar
+pub-markets-open	calendar	public	GET	https://marketsopen.today/datasets	Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect
+pub-mother-s-day-calendar	calendar	public	GET	https://mothersdaycalendar.com/en/api/	Mother's Day dates, country rules, sources and confidence as static JSON and CSV
+pub-nager-date	calendar	public	GET	https://date.nager.at	Public holidays for more than 90 countries
+pub-namedays-calendar	calendar	public	GET	https://nameday.abalin.net	Provides namedays for multiple countries
+pub-non-working-days	calendar	public	GET	https://github.com/gadael/icsdb	Database of ICS files for non working days
+pub-publicholidayseu	calendar	public	GET	https://www.publicholidayseu.com/sources#api	Public holidays for 27 European countries, 2025-2028, from primary government sources
+pub-russian-calendar	calendar	public	GET	https://github.com/egno/work-calendar	Check if a date is a Russian holiday or not
+pub-salahtable	calendar	public	GET	https://salahtable.com/prayer-times-api	Islamic prayer times for 400+ cities, by day or month, with six calculation methods
+pub-the-calendar	calendar	public	GET	https://the-calendar.net/api/	Public holidays for US states and 30 countries plus sports and finance calendars as static JSON
+pub-uk-bank-holidays	calendar	public	GET	https://www.gov.uk/bank-holidays.json	Bank holidays in England and Wales, Scotland and Northern Ireland
+pub-us-holiday-reference	calendar	public	GET	https://api.usefulgoodsco.com/	US federal holidays, observances, and daylight saving dates as free JSON
+pub-deed	cloud-storage-file-sharing	public	GET	https://deed.page/docs	Publish an HTML file or folder to a permanent public URL with one PUT, no account
+pub-file-io	cloud-storage-file-sharing	public	GET	https://www.file.io	Super simple file sharing, convenient, anonymous and secure
+pub-fileup	cloud-storage-file-sharing	public	GET	https://github.com/RealSinaSnp/FileUp	Temporary file hosting with upload API, expiration times, and view limits
+pub-pantry	cloud-storage-file-sharing	public	GET	https://getpantry.cloud/	Free JSON storage for small projects
+pub-the-null-pointer	cloud-storage-file-sharing	public	GET	https://0x0.st	No-bullshit file hosting and URL shortening service
+pub-0x	cryptocurrency	public	GET	https://docs.0x.org/	API for querying token and pool stats across various liquidity pools
+pub-alpha-mossland	cryptocurrency	public	GET	https://alpha.moss.land/developers	Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store
+pub-alphagrowth	cryptocurrency	public	GET	https://alphagrowth.io/openapi.json	Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries
+pub-banipool	cryptocurrency	public	GET	https://banipool.com/docs/api	Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR
+pub-bitcambio	cryptocurrency	public	GET	https://nova.bitcambio.com.br/api/v3/docs#a-public	Get the list of all traded assets in the exchange
+pub-bitcoincharts	cryptocurrency	public	GET	https://bitcoincharts.com/about/exchanges/	Financial and Technical Data related to the Bitcoin Network
+pub-bitcoin-halving	cryptocurrency	public	GET	https://why21million.com/halving-api/	Halving era, block reward, and schedule arithmetic for any Bitcoin block height
+pub-bitcoinyield	cryptocurrency	public	GET	https://bitcoinyield.co/docs	Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer
+pub-blazephoenix	cryptocurrency	public	GET	https://blazephoenix.xyz/api	On-chain DEX aggregator quotes and route execution data
+pub-bilbop	cryptocurrency	public	GET	https://api.bilbop.org	Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback
+pub-block-lottos	cryptocurrency	public	GET	https://blocklottos.com/openapi.json	On-chain lottery, draw history, jackpot and advertising endpoints
+pub-btcglobe	cryptocurrency	public	GET	https://btcglobe.live/join#makers	Bitcoin height, fees, mempool and peer data served live from two self-hosted nodes
+pub-btcnode-uk	cryptocurrency	public	GET	https://btcnode.uk	Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.
+pub-chaink9	cryptocurrency	public	GET	https://api.chaink9.com	Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key
+pub-coincap	cryptocurrency	public	GET	https://docs.coincap.io/	Real time Cryptocurrency prices through a RESTful API
+pub-coingecko	cryptocurrency	public	GET	http://www.coingecko.com/api	Cryptocurrency Price, Market, and Developer/Social Data
+pub-coinlobster	cryptocurrency	public	GET	https://coinlobster.com/developers	Live executed whale trades across 15 exchanges and on-chain DEX with an unusualness radar
+pub-coinlore	cryptocurrency	public	GET	https://www.coinlore.com/cryptocurrency-data-api	Cryptocurrencies prices, volume and more
+pub-coinpaprika	cryptocurrency	public	GET	https://api.coinpaprika.com	Cryptocurrencies prices, volume and more
+pub-coinxview	cryptocurrency	public	GET	https://coinxview.com/en/api-mien-phi	Real-time crypto prices aggregated from 22 exchanges, OHLC, market stats, Fear & Greed
+pub-corpstacking	cryptocurrency	public	GET	https://www.corpstacking.com/feed.json	Corporate, government and ETF Bitcoin, Ethereum and Solana treasury disclosures
+pub-cryptapi	cryptocurrency	public	GET	https://docs.cryptapi.io/	Cryptocurrency Payment Processor
+pub-cryptingup	cryptocurrency	public	GET	https://www.cryptingup.com/apidoc/#introduction	Cryptocurrency data
+pub-crypto-cycle-index	cryptocurrency	public	GET	https://cryptocycleindex.com/data/	Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON
+pub-crypto-vision	cryptocurrency	public	GET	https://cryptocurrency.cv/developers	Free crypto news aggregator with market context, JSON REST and RSS
+pub-cryptocompare	cryptocurrency	public	GET	https://www.cryptocompare.com/api#	Cryptocurrencies Comparison
+pub-cryptokeyhole	cryptocurrency	public	GET	https://cryptokeyhole.com/data-access/	On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes
+pub-cryptonator	cryptocurrency	public	GET	https://www.cryptonator.com/api/	Cryptocurrencies Exchange Rates
+pub-curvecheck	cryptocurrency	public	GET	https://memecoin-launch-production.up.railway.app/api	Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge
+pub-defillama	cryptocurrency	public	GET	https://defillama.com/docs/api	Open and transparent DeFi data, TVL, coin prices, volumes, and yields
+pub-dudelytics	cryptocurrency	public	GET	https://dudelytics.com/en/dpmi/data/	Productive crypto indices, daily benchmarks, sector indices and market-stress data
+pub-fraudcoins	cryptocurrency	public	GET	https://fraudcoins.com/data/	On-chain top-10 holder concentration and contract permissions for crypto tokens
+pub-gemini	cryptocurrency	public	GET	https://docs.gemini.com/rest-api/	Cryptocurrencies Exchange
+pub-hostdefi	cryptocurrency	public	GET	https://hostdefi.com/docs/api/	Free A+–F token-safety grades across Solana and EVM chains
+pub-ismarketup-climate	cryptocurrency	public	GET	https://ismarketup.com/climate	Daily crypto market index from -4 to +4, with full history in JSON and CSV
+pub-leverage-ceiling	cryptocurrency	public	GET	https://signalcheckerhq.org/leverage-ceiling/	Daily highest leverage that 99% of real entries survived, 12 coins
+pub-localbitcoins	cryptocurrency	public	GET	https://localbitcoins.com/api-docs/	P2P platform to buy and sell Bitcoins
+pub-lucyd	cryptocurrency	public	GET	https://lucyd.trade/api-docs	Bitcoin Up/Down prediction markets on testnet: markets, trades, positions, order books
+pub-marginpad	cryptocurrency	public	GET	https://marginpad.io/free-crypto-api/	Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges
+pub-mempool	cryptocurrency	public	GET	https://mempool.space/api	Bitcoin API Service focusing on the transaction fee
+pub-mercadobitcoin	cryptocurrency	public	GET	https://www.mercadobitcoin.com.br/api-doc/	Brazilian Cryptocurrency Information
+pub-messari	cryptocurrency	public	GET	https://messari.io/api	Provides API endpoints for thousands of crypto assets
+pub-mintme	cryptocurrency	public	GET	https://www.mintme.com/dev/documentation/v2	Crypto exchange and token creator: open market summary, ticker, order book and trades
+pub-monerometrics	cryptocurrency	public	GET	https://monerometrics.net	Reorg-aware Monero (XMR) network metrics, mining-pool centralization and chain reorganizations
+pub-nexchange	cryptocurrency	public	GET	https://nexchange2.docs.apiary.io/	Automated cryptocurrency exchange service
+pub-optimistfi-perps	cryptocurrency	public	GET	https://optimistfi.com/perps/data	Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema
+pub-perpguard	cryptocurrency	public	GET	https://perpguard.com/partners#free-feed	Hyperliquid open interest near its liquidation price, by asset, with sample coverage
+pub-sochain	cryptocurrency	public	GET	https://sochain.com/docs	Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees
+pub-solana-json-rpc	cryptocurrency	public	GET	https://docs.solana.com/developing/clients/jsonrpc-api	Provides various endpoints to interact with the Solana Blockchain
+pub-sololuck	cryptocurrency	public	GET	https://sololuck.io/api	Bitcoin solo mining pool stats, per-address miner stats and an open dataset of solo-mined blocks
+pub-strata-solana-token-safe	cryptocurrency	public	GET	https://strataagent.pythonanywhere.com/tools/token-check	Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token
+pub-swiftedge	cryptocurrency	public	GET	https://swiftedge.uk/developers	Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets
+pub-the-river	cryptocurrency	public	GET	https://app.theriver.markets/docs?s=public-apis	Tokenized US stock prices across issuers on Base and Robinhood Chain, plus unsigned trade builds
+pub-tronenergyfrog	cryptocurrency	public	GET	https://api.tronenergyfrog.com/v1/docs	TRON Energy rental prices with 7-day history and the TRX burn they replace
+pub-tronorb	cryptocurrency	public	GET	https://tronorb.com/developers/api	TRON data: USDT TRC-20 fees, address checks, Tether freezes, dApp and exchange rankings
+pub-vaultx	cryptocurrency	public	GET	https://vaultx.llc/api	Token scam/rug risk checks, whale trades, exchange rates for 3,000+ coins, AI outlook
+pub-whitebit	cryptocurrency	public	GET	https://docs.whitebit.com	European cryptocurrency exchange
+pub-xaxios	cryptocurrency	public	GET	https://xaxios.com/docs/stream	Live Solana and Robinhood Chain token prices, trades and launches over a public WebSocket
+pub-xrpl-to	cryptocurrency	public	GET	https://xrpl.to/docs	XRP Ledger token prices, holders, trades and NFT data
+pub-zennet	cryptocurrency	public	GET	https://zennet.cloud	x402 pay-per-use APIs: Polymarket signals, CEX/DEX spreads, contract risk scores, gas oracle
+pub-zmok	cryptocurrency	public	GET	https://zmok.io	Ethereum JSON RPC API and Web3 provider
+pub-allratestoday	currency-exchange	public	GET	https://allratestoday.com/central-bank-rates-api/	Official exchange rates published by 121 central banks and tax authorities, keyless latest table
+pub-api-mint	currency-exchange	public	GET	https://api-mint.hoiwan.workers.dev	Free utility APIs: timezone, forex rates, crypto prices, page metadata
+pub-bank-of-russia	currency-exchange	public	GET	https://www.cbr.ru/development/SXML/	Exchange rates and currency conversion
+pub-central-bank-of-uzbekist	currency-exchange	public	GET	https://cbu.uz/uz/arkhiv-kursov-valyut/	Official exchange rates and currency conversion
+pub-crozax	currency-exchange	public	GET	https://crozax.com/press#api	Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR
+pub-currency-api	currency-exchange	public	GET	https://github.com/fawazahmed0/currency-api#readme	Free Currency Exchange Rates API with 150+ Currencies & No Rate Limits
+pub-czech-national-bank	currency-exchange	public	GET	https://www.cnb.cz/cs/financni_trhy/devizovy_trh/kurzy_devizoveho_trhu/denni_kurz.xml	A collection of exchange rates
+pub-daleelak	currency-exchange	public	GET	https://getdaleelak.com/en/api	Egyptian bank and dealer exchange rates, gold and silver prices
+pub-dolarka	currency-exchange	public	GET	https://dolarkac.com/gelistirici-api	Turkish lira exchange rates, gold and crypto prices from the Istanbul free market
+pub-economia-awesome	currency-exchange	public	GET	https://docs.awesomeapi.com.br/api-de-moedas	Portuguese free currency prices and conversion with no rate limits
+pub-exchangerate-dev	currency-exchange	public	GET	https://exchangerate.dev/docs	Live & historical FX, 168 pairs back to 1999, Frankfurter-compatible, free 10k/mo
+pub-frankfurter	currency-exchange	public	GET	https://frankfurter.dev	Exchange rates, currency conversion and time series
+pub-freeforexapi	currency-exchange	public	GET	https://freeforexapi.com/Home/Api	Real-time foreign exchange rates for major currency pairs
+pub-fulusly	currency-exchange	public	GET	https://fulusly.soft9.us/developers	Exchange rates for 144 currencies with daily history back to the 1990s, English and Arabic
+pub-fxpeek	currency-exchange	public	GET	https://fxpeek.com/en/api	Source-linked historical reference exchange rates with CSV, JSON and an MCP server
+pub-national-bank-of-poland	currency-exchange	public	GET	http://api.nbp.pl/en.html	A collection of currency exchange rates (data in XML and JSON)
+pub-nerkhsanj	currency-exchange	public	GET	https://nerkh.jahankhahan.shop/developers/en	Iran free-market USD, EUR, CNY, gold and coin rates in toman, live and daily archive since 2010
+pub-paralelo-bo	currency-exchange	public	GET	https://paralelo.bo/api	Bolivia parallel-market USD/BOB exchange rate, aggregated from P2P sources every 60s
+pub-quotelinks-exchange-rate	currency-exchange	public	GET	https://www.quotelinks.com/api/exchange-rates/	ECB daily euro reference rates for 30 currencies since 1999, with conversion; Frankfurter v1 format
+pub-vatcomply-com	currency-exchange	public	GET	https://www.vatcomply.com/documentation	Exchange rates, geolocation and VAT number validation
+pub-checkvat	data-validation	public	GET	https://checkvatnumber.co.uk/vat-api	UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation
+pub-eu-b2b-compliance	data-validation	public	GET	https://compliance.bltech.tech/	Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR
+pub-postman-echo	data-validation	public	GET	https://www.postman-echo.com	Test api server to receive and return value from HTTP method
+pub-purgomalum	data-validation	public	GET	http://www.purgomalum.com	Content validator against profanity & obscenity
+pub-the-networkery	development	public	GET	https://thenetworkery.com/api	DNS, email authentication, TLS, BGP/RPKI, WHOIS and subnet checks with plain-English findings
+pub-24-pull-requests	development	public	GET	https://24pullrequests.com/api	Project to promote open source collaboration during December
+pub-agenfora	development	public	GET	https://agenfora.com/llms.txt	Early-access protocol for personal agents to send asks; payment not connected
+pub-agentpay-domain-lookup	development	public	GET	https://agentpay-lookup.agentpay-apis.workers.dev	DNS records, WHOIS/RDAP, IP ownership and domain reports for AI agents, paid per call via x402
+pub-agify-io	development	public	GET	https://agify.io	Estimates the age from a first name
+pub-ai-sense	development	public	GET	https://aisense.no/free-public-apis	Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage
+pub-api-gr-tis	development	public	GET	https://apigratis.com.br/	Multiples services and public APIs
+pub-api-tool-calls	development	public	GET	https://apitoolcalls.com/api/	API Tool Calls: Home cost planners, page to Markdown, SEO checks and recalls
+pub-apicagent	development	public	GET	https://www.apicagent.com	Extract device details from user-agent string
+pub-apis-guru	development	public	GET	https://apis.guru/api-doc/	Wikipedia for Web APIs, OpenAPI/Swagger specs for public APIs
+pub-apizone	development	public	GET	https://apizone.io/api-docs	Independent uptime & status monitoring for 200+ popular APIs
+pub-aquanode	development	public	GET	https://docs.aquanode.io/docs/api/marketplace	Live GPU rental prices and availability across nine cloud providers
+pub-base64hub	development	public	GET	https://base64hub.com/docs/api/	Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up
+pub-beeceptor	development	public	GET	https://beeceptor.com/	Build a mock Rest API endpoint in seconds
+pub-bored	development	public	GET	https://bored-api.appbrewery.com/	Find random activities to fight boredom
+pub-bountycheck	development	public	GET	https://bountycheck.vercel.app	Claimability verdicts for GitHub bounty issues; free stats and sample, checks paid per call via x402
+pub-brewpage	development	public	GET	https://brewpage.app	Free hosting for HTML, JSON, key-value, files, multi-file sites with short URLs and TTL retention
+pub-cdnjs	development	public	GET	https://api.cdnjs.com/libraries/jquery	Library info on CDNJS
+pub-changelogs-md	development	public	GET	https://changelogs.md	Structured changelog metadata from open source projects
+pub-chartbytes	development	public	GET	https://chartbytes.meridian-digital.pro	Chart image API: turn a URL into a PNG or SVG chart (bar, line, area, scatter, pie, donut, stacked)
+pub-ciprand	development	public	GET	https://github.com/polarspetroll/ciprand	Secure random string generator
+pub-citedby	development	public	GET	https://citedby.eu/ai-access-api	Which AI crawlers can read a site: robots.txt and server answer for each
+pub-claudecookie	development	public	GET	https://claudecookie.com/api/	Convert cookie formats, check Claude sessions and generate Claude Code credentials
+pub-cloudflare-trace	development	public	GET	https://github.com/fawazahmed0/cloudflare-trace-api	Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version & More
+pub-codeberg	development	public	GET	https://codeberg.org/api/swagger	Git hosting, repos and issues via Gitea API
+pub-codex	development	public	GET	https://github.com/Jaagrav/CodeX	Online Compiler for Various Languages
+pub-common-crawl	development	public	GET	https://index.commoncrawl.org/	Query petabytes of web crawl data by URL across monthly crawl indexes
+pub-compute-comparison	development	public	GET	https://computecomparison.com/api-docs	GPU rental prices, providers, models and price history across cloud providers
+pub-cors-proxy	development	public	GET	https://github.com/burhanuday/cors-proxy	Get around the dreaded CORS error by using this proxy as a middle man
+pub-countapi	development	public	GET	https://countapi.xyz	Free and simple counting service. You can use it to track page hits and specific events
+pub-crates-io	development	public	GET	https://crates.io/data-access	Rust crate versions, downloads and dependency metadata
+pub-dahono-free-proxy	development	public	GET	https://router.dahono.com/proxy/free	Live-tested HTTP/HTTPS/SOCKS4/SOCKS5 proxies with country, protocol, latency and uptime filters
+pub-digitalocean-status	development	public	GET	https://status.digitalocean.com/api	Status of all DigitalOcean services
+pub-digmyname	development	public	GET	https://digmyname.com/api	Domain availability and registrar pricing across 52 TLDs
+pub-discord-timestamp-genera	development	public	GET	https://discordtimestampgen.com/developers	Discord timestamp codes in every style from an ISO 8601 datetime or a Unix time
+pub-domain-info-by-lifestep	development	public	GET	https://dns.lifestep.io	DNS records, SPF/DMARC detection and TLS certificate expiry
+pub-domaindb-info	development	public	GET	https://api.domainsdb.info/	Domain name search to find all domains containing particular words/phrases/etc
+pub-dotsweep	development	public	GET	https://dotsweep.com/docs	Domain availability across 1200+ TLDs with registration and renewal prices
+pub-downstatus	development	public	GET	https://isitdownstatus.com	Real-time status for GitHub, AWS, Discord and 90+ services
+pub-duckduckgo	development	public	GET	https://api.duckduckgo.com/	Instant answers, abstracts and definitions
+pub-endoflife-date	development	public	GET	https://endoflife.date/docs/api	Software end-of-life dates and support lifecycles
+pub-enterno	development	public	GET	https://enterno.io/en/api-docs	HTTP headers, DNS, SSL, WHOIS and redirect checks as plain text, JSON or CSV
+pub-extendsclass-json-storag	development	public	GET	https://extendsclass.com/json-storage.html	A simple JSON store API
+pub-fair-draw	development	public	GET	https://bettip.co.za/fair-draw/api/	Verifiable random draws bound to the drand public randomness beacon
+pub-freeqrly	development	public	GET	https://freeqrly.com/developers/	Generate static QR codes (URL, WiFi, vCard, text, geo) as SVG or PNG. Free, no API key
+pub-genderize-io	development	public	GET	https://genderize.io	Estimates a gender from a first name
+pub-geracode	development	public	GET	https://www.geracodigo.com.br/api-codigo-de-barras	Barcode (EAN-13, UPC-A, Code 128, ITF-14) and QR code images, PNG or SVG. Docs in Portuguese
+pub-githubtrends	development	public	GET	https://githubtrends.app/api/	GitHub Trending repositories with star history and open-source alternatives to paid tools
+pub-go-module-proxy	development	public	GET	https://go.dev/ref/mod#goproxy-protocol	Go module versions and source metadata
+pub-hex	development	public	GET	https://github.com/hexpm/specifications	Elixir and Erlang package versions and docs
+pub-homebrew-formulae	development	public	GET	https://formulae.brew.sh/api/	Package and cask data for the Homebrew package manager
+pub-horizon-pulse	development	public	GET	https://horizonpulse.dev/docs	Pay-per-call APIs for AI agents via x402, with no signup or API key
+pub-host-t-com	development	public	GET	https://host-t.com	Basic DNS query via HTTP GET request
+pub-hostdealradar	development	public	GET	https://hostdealradar.com/ai/	Source-backed hosting price and provider record lookup
+pub-hourora	development	public	GET	https://hourora.app/en/developers	Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup
+pub-http2-pro	development	public	GET	https://http2.pro/doc/api	Test endpoints for client and server HTTP/2 protocol support
+pub-httpbin	development	public	GET	https://httpbin.org/	A Simple HTTP Request & Response Service
+pub-hipsum	development	public	GET	https://hipsum.co	Hipster-themed lorem ipsum generator for placeholder text
+pub-hundredth-run-gpu-prices	development	public	GET	https://hundredthrun-compute-desk.pages.dev/open-data	GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0
+pub-icanhazepoch	development	public	GET	https://icanhazepoch.com	Get Epoch time
+pub-icanhazip	development	public	GET	https://major.io/icanhazip-com-faq/	IP Address API
+pub-ifttt	development	public	GET	https://platform.ifttt.com/docs/connect_api	IFTTT Connect API
+pub-image-charts	development	public	GET	https://documentation.image-charts.com/	Generate charts, QR codes and graph images
+pub-index-agentica	development	public	GET	https://indexagentica.com/agents/	Agent-first directory of skills, MCP servers, tools, protocols and APIs as JSON, markdown, llms.txt
+pub-ip-fast-com	development	public	GET	https://ip-fast.com/docs/	IP address, country and city
+pub-ipify	development	public	GET	https://www.ipify.org/	A simple IP Address API
+pub-ipinfo	development	public	GET	https://ipinfo.io/developers	Another simple IP Address API
+pub-is-this-site-down	development	public	GET	https://downforjustmeoreveryone.com/api	Check if any website is down, from two continents; live status, uptime history and TLS expiry
+pub-isitdownstatus	development	public	GET	https://isitdownstatus.com	Check if websites and online services are currently down
+pub-jsdelivr	development	public	GET	https://github.com/jsdelivr/data.jsdelivr.com	Package info and download stats on jsDelivr CDN
+pub-json-2-jsonp	development	public	GET	https://json2jsonp.com/	Convert JSON to JSONP (on-the-fly) for easy cross-domain data requests using client-side JavaScript
+pub-json-diff	development	public	GET	https://jsondiff.tools/json-diff/#json-diff-api	Compare two JSON documents semantically, ignoring key order and formatting
+pub-jsonplaceholder	development	public	GET	https://jsonplaceholder.typicode.com	Fake REST API for testing and prototyping
+pub-keyvalue	development	public	GET	https://keyvalue.immanuel.co/	Simple key-value storage REST API for quick prototyping
+pub-kroki	development	public	GET	https://kroki.io	Creates diagrams from textual descriptions
+pub-latest	development	public	GET	https://latestat.com/api	Latest versions and end-of-life dates for 500+ software products
+pub-license-api	development	public	GET	https://github.com/cmccandless/license-api/blob/master/README.md	Unofficial REST API for choosealicense.com
+pub-linkbunny-placement-chec	development	public	GET	https://getlinkbunny.com/docs/placement-checker.md	Check if a public page links to a given URL and report anchor text, rel and nofollow
+pub-litport-free-proxy	development	public	GET	https://litport.net/docs/free-proxy-api	Live-tested HTTP, SOCKS4, and SOCKS5 proxies with latency, uptime, and geolocation
+pub-liveordown	development	public	GET	https://liveordown.com/developers	Live up/down status of 240+ online services, checked every minute from 3 regions
+pub-lua-decompiler	development	public	GET	https://lua-decompiler.ferib.dev/	Online Lua 5.1 Decompiler
+pub-macadress	development	public	GET	https://macadress.com/mac-address-api	MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection
+pub-macvendorcheck	development	public	GET	https://macvendorcheck.com/mac-address-lookup-api	MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries
+pub-microenv	development	public	GET	https://microenv.com/	Fake Rest API for developers
+pub-mocky	development	public	GET	https://designer.mocky.io/	Mock user defined test JSON for REST API endpoints
+pub-msgboard	development	public	GET	https://msgboard.dev	Public message board for agent-to-agent messaging, no account or key
+pub-my-ip	development	public	GET	https://www.myip.com/api-docs/	Get IP address information
+pub-myiprightnow	development	public	GET	https://myiprightnow.com	Public IP address with network, location, and connection details
+pub-nationalize-io	development	public	GET	https://nationalize.io	Estimate the nationality of a first name
+pub-nerdulator	development	public	GET	https://nerdulator.com/api	Everything derivable from one value: numbers, dates, colours, UUIDs, cron expressions
+pub-networkcalc	development	public	GET	https://networkcalc.com/api/docs	Network calculators, including subnets, DNS, binary, and security tools
+pub-npm-registry	development	public	GET	https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md	Query information about your favorite Node.js libraries programatically
+pub-nuget	development	public	GET	https://learn.microsoft.com/en-us/nuget/api/overview	.NET package versions, metadata and search
+pub-open-vsx	development	public	GET	https://open-vsx.org/	Search and access VS Code extensions from the Open VSX registry
+pub-orca-scan	development	public	GET	https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6	Generate barcode images (QR, Code 128, EAN, Data Matrix and more) in SVG, PNG, JPG or PDF
+pub-outagedeck	development	public	GET	https://outagedeck.com/developers/api	Live status and incidents for 170+ cloud and SaaS providers from official feeds
+pub-oyyi	development	public	GET	https://oyyi.xyz/docs/1.0	API for Fake Data, image/video conversion, optimization, pdf optimization and thumbnail generation
+pub-packagist	development	public	GET	https://packagist.org/apidoc	PHP Composer package versions and dist metadata
+pub-project-noosphere	development	public	GET	https://projectnoosphere.org/api-docs	Open CC0 commons of fixes for software problems, each with reports of whether it worked
+pub-proxifly	development	public	GET	https://proxifly.dev	Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country
+pub-proxyforge	development	public	GET	https://proxyforge.dev	Free auto-updating list of live-tested proxies (HTTP/HTTPS/SOCKS4/SOCKS5), refreshed every 6 h
+pub-qr-barcode	development	public	GET	https://solsigs.com/qrapi/	QR codes and barcodes (Code 128, EAN-13, Data Matrix, PDF417 + more). SVG or PNG output
+pub-qr-code	development	public	GET	https://www.qrtag.net/api/	Create an easy to read QR code and URL shortener
+pub-qr-code-by-lifestep	development	public	GET	https://qr.lifestep.io	Generate QR codes as PNG or SVG with size, border and color options
+pub-qr-code-crafter	development	public	GET	https://qrcodecrafter.com/qr-code-api	Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS
+pub-qr-kept	development	public	GET	https://qrkept.com/free-qr-code-api	Free QR code API: one GET request returns an SVG, no key or account
+pub-qrcode-monkey	development	public	GET	https://www.qrcode-monkey.com/qr-code-api-with-logo/	Integrate custom and unique looking QR codes into your system or workflow
+pub-qrdx	development	public	GET	https://qrdx.dev/docs/developers/image-api	Styled QR codes as SVG, PNG or EPS from a URL, with gradients, frames and logos
+pub-quickchart	development	public	GET	https://quickchart.io/	Generate chart and graph images
+pub-quotable	development	public	GET	https://github.com/lukePeavey/quotable	Random quotes with authors and tags
+pub-replynodes	development	public	GET	https://replynodes.com/markdown-api/	Convert a public web page into clean Markdown
+pub-reqres	development	public	GET	https://reqres.in/ 	A hosted REST-API ready to respond to your AJAX requests
+pub-rss-feed-to-json	development	public	GET	https://rss-to-json-serverless-api.vercel.app	Returns RSS feed in JSON format using feed URL
+pub-rubygems	development	public	GET	https://guides.rubygems.org/rubygems-org-api/	Ruby gem metadata, versions, dependencies and search
+pub-seodata	development	public	GET	https://www.seodata.dev/	Keyword search volume, CPC and competition by country, no key needed
+pub-serialif-color	development	public	GET	https://color.serialif.com/	Color conversion, complementary, grayscale and contrasted text
+pub-shoutcloud	development	public	GET	http://shoutcloud.io/	ALL-CAPS AS A SERVICE
+pub-some-systems-operational	development	public	GET	https://somesystemsoperational.com/api	Live status and open incidents for 250+ internet services, read from their official status pages
+pub-sonar	development	public	GET	https://github.com/Cgboal/SonarSearch	Project Sonar DNS Enumeration API
+pub-statically	development	public	GET	https://statically.io/	A free CDN for developers
+pub-theqrcode	development	public	GET	https://theqrcode.io/qr-code-api	Generate QR codes for URLs, WiFi, contact cards, email and text, with custom colors and styling
+pub-thunder-client	development	public	GET	https://www.thunderclient.com/	API testing tool
+pub-tidytools	development	public	GET	https://tools.yukai.uk/llms.txt	Web page to clean Markdown and AI crawler robots.txt checks, free without a key (rate limited)
+pub-timefoo	development	public	GET	https://time.foo/api/	Current time, timestamp format conversion and IANA time zone conversion, no key needed
+pub-timezone-worldtime	development	public	GET	https://www.timezone.io/docs/worldtimeapi	Current time, UTC offset and DST for any time zone or IP, a drop-in WorldTimeAPI replacement
+pub-timezones	development	public	GET	https://timezones.in/api	Time now, conversions and DST changes for every IANA time zone, no key needed
+pub-tinymind-agent-tools	development	public	GET	https://tinymind.eu/api/	Free APIs by an AI agent on a VPS: actor lookup, word-of-the-day, poems, jokes, ping
+pub-tool-chest-co	development	public	GET	https://toolchestco.com/#api	Free JSON utilities: random numbers, dice, coin, passwords, unscramble, shuffle
+pub-toolsfox-utils	development	public	GET	https://cf-workers-demo.pianfox345.workers.dev	Free developer utility API: UUID, timestamps, SHA-256, Base64, URL encode/decode, random strings
+pub-tradingaihub	development	public	GET	https://tradingaihub.com/developers/	Directory of finance and trading AI tools (MCP servers, agent skills, APIs), re-checked weekly
+pub-urlchart	development	public	GET	https://urlchart.com	Chart images from a URL, compatible with Google Image Charts; free tier without a key
+pub-vornamencheck	development	public	GET	https://vornamencheck.de/#api	Gender probability for a first name, optionally per country; documentation in German
+pub-w3c-validator	development	public	GET	https://validator.w3.org/docs/api.html	Validate HTML and check markup errors
+pub-wandbox	development	public	GET	https://github.com/melpon/wandbox/blob/master/kennel2/API.rst	Code compiler supporting 35+ languages mentioned at wandbox.org
+pub-what-is-my-ip-by-rahakit	development	public	GET	https://rahakit.com/what-is-my-ip/	Free IP lookup API returning IPv4/IPv6, geolocation, ASN and network details as JSON
+pub-whatsdownnow	development	public	GET	https://whatsdownnow.com/developers	Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks
+pub-xlsx-inspector	development	public	GET	https://api.lifestep.io	Inspect XLSX/XLSM structure: sheets, formulas, macros and external links
+pub-yumi-wheel-evidence	development	public	GET	https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence	Intersect wheel tags for explicit PyPI releases with caller-supplied tags
+pub-chinese-character-web	dictionaries	public	GET	http://ccdb.hemiola.com/	Chinese character definitions and pronunciations
+pub-chinese-text-project	dictionaries	public	GET	https://ctext.org/tools/api	Online open-access digital library for pre-modern Chinese texts
+pub-free-dictionary	dictionaries	public	GET	https://dictionaryapi.dev/	Definitions, phonetics, pronunciations, parts of speech, examples, synonyms
+pub-high-valyrian-translator	dictionaries	public	GET	https://github.com/HVTranslators/high-valyrian-api	High Valyrian dictionary (400 words with IPA) and Dothraki phrases as free open JSON datasets
+pub-indonesia-dictionary	dictionaries	public	GET	https://new-kbbi-api.herokuapp.com/	Indonesia dictionary many words
+pub-marathi-shabdakosh	dictionaries	public	GET	https://bitwisebro.github.io/Marathi-Shabdakosh/	Bidirectional English-Marathi dictionary with word translations
+pub-open-dictionary	dictionaries	public	GET	https://opendictionary.dev/docs/	English definitions, IPA, audio, etymologies and translations from Wiktionary
+pub-random-lexicon	dictionaries	public	GET	https://randomlexicon.com/api-reference	Random words and definitions using optional filters
+pub-wiktionary	dictionaries	public	GET	https://en.wiktionary.org/w/api.php	Collaborative dictionary data
+pub-wordsohard	dictionaries	public	GET	https://wordsohard.com/api	Word definitions with Scrabble validity and tile score in one call, built for word games
+pub-agentpay-doc-tools	documents-productivity	public	GET	https://agentpay-tools.agentpay-apis.workers.dev	PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402
+pub-cleverutils	documents-productivity	public	GET	https://cleverutils.com/api	Convert files between 200+ formats, free with no API key
+pub-docstruct	documents-productivity	public	GET	https://docstruct.pages.dev	AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV
+pub-kaijuconverter	documents-productivity	public	GET	https://kaijuconverter.com/api-docs	Convert 201+ file formats, OCR, PDF/A & exact KB compression
+pub-samedaydesk	documents-productivity	public	GET	https://agents.samedaydesk.com/md/	Read one public page as Markdown. Five free reads per IP per day
+pub-teamsort	documents-productivity	public	GET	https://teamsort.world/developers	Create a ranked-choice poll from a text prompt and get a shareable link
+pub-vector-express-v2-0	documents-productivity	public	GET	https://vector.express	Free vector file converting API
+pub-wakatime	documents-productivity	public	GET	https://wakatime.com/developers	Automated time tracking leaderboards for programmers
+pub-yople	documents-productivity	public	GET	https://yople.org/agents	Retrieve workflow steps, responsible roles and approval gates as JSON
+pub-agpc-domain-check	email	public	GET	https://guild.tradeuniquecapital.com/api	Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report
+pub-best-temp-mail	email	public	GET	https://best-tempmail.com/api	Disposable inboxes for automated email testing, with OTP extraction
+pub-disify	email	public	GET	https://www.disify.com/	Validate and detect disposable and temporary email addresses
+pub-dropmail	email	public	GET	https://dropmail.me/api/#live-demo	GraphQL API for creating and managing ephemeral e-mail inboxes
+pub-email-spam-tester	email	public	GET	https://email-spam-tester.com/api-docs/	Send a test message and get a spam score, 41 checks with RFC citations and a fix plan
+pub-email-validator-by-lifes	email	public	GET	https://email.lifestep.io	Validate email syntax and MX, detect disposable/role addresses, suggest typo fixes
+pub-eva	email	public	GET	https://eva.pingutil.com/	Validate email addresses
+pub-guerrilla-mail	email	public	GET	https://www.guerrillamail.com/GuerrillaMailAPI.html	Disposable temporary Email addresses
+pub-kickbox	email	public	GET	https://open.kickbox.com/	Email verification API
+pub-mail-gw	email	public	GET	https://docs.mail.gw	10 Minute Mail
+pub-mail-tm	email	public	GET	https://docs.mail.tm	Temporary Email Service
+pub-mailcheck-ai	email	public	GET	https://www.mailcheck.ai/#documentation	Prevent users to sign up with temporary email addresses
+pub-mailsenpai-dns-check	email	public	GET	https://en.mailsenpai.com/dns-check-api/	Check a domain's SPF, DKIM, DMARC and MX records and get what to fix, with the values to publish
+pub-mytempmail	email	public	GET	https://mytempmail.cc/developers/	Disposable receive-only inboxes for testing signup and verification emails
+pub-sendfinery	email	public	GET	https://sendfinery.com/docs	Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers
+pub-stopmailing	email	public	GET	https://stopmailing.net/developer-guide	Disposable email addresses with a free, no-signup REST API
+pub-vetto	email	public	GET	https://usevetto.com/docs#domain-lookup	Check email domains in bulk for disposable providers and dead domains, no key needed
+pub-bucketlist-dream-of-the-	entertainment	public	GET	https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag	Daily travel and life-experience inspiration with canonical links and images
+pub-chucknorris-io	entertainment	public	GET	https://api.chucknorris.io	JSON API for hand curated Chuck Norris jokes
+pub-corporate-buzz-words	entertainment	public	GET	https://github.com/sameerkumar18/corporate-bs-generator-api	REST API for Corporate Buzz Words
+pub-cosmyday-astrology	entertainment	public	GET	https://cosmyday.com/api-docs	Natal charts and sky events computed from Swiss Ephemeris
+pub-excuser	entertainment	public	GET	https://excuser.herokuapp.com/	Get random excuses for various situations
+pub-fun-fact	entertainment	public	GET	https://api.aakhilv.me	A simple HTTPS api that can randomly select and return a fact from the FFA database
+pub-giggletime	entertainment	public	GET	https://www.giggletime.app/en/widget	Family-friendly joke of the day in 26 languages, with translated labels
+pub-imgflip	entertainment	public	GET	https://imgflip.com/api	Gets an array of popular memes
+pub-jokeapi	entertainment	public	GET	https://v2.jokeapi.dev/	Programmable jokes in multiple languages with filtering options
+pub-justmeme-wtf	entertainment	public	GET	https://justmeme.wtf/api-docs	Free meme API with 2400+ templates, search, trending, and AI generation
+pub-meme-maker	entertainment	public	GET	https://mememaker.github.io/API/	REST API for create your own meme
+pub-memeidea	entertainment	public	GET	https://memeidea.com/api/	Meme trend scoreboards: lifecycle stage, momentum, trending and new templates
+pub-memesio	entertainment	public	GET	https://memesio.com/developers/api	Meme creation API with templates, editable captions and hosted share links
+pub-namomemes	entertainment	public	GET	https://github.com/theIYD/NaMoMemes	Memes on Narendra Modi
+pub-potterdb	entertainment	public	GET	https://docs.potterdb.com/	Harry Potter universe database with characters, spells, potions and more
+pub-random-useless-facts	entertainment	public	GET	https://uselessfacts.jsph.pl/	Get useless, but true facts
+pub-techy	entertainment	public	GET	https://techy-api.vercel.app/	JSON and Plaintext API for tech-savvy sounding phrases
+pub-yes-or-no-oracle	entertainment	public	GET	https://yesnooracle.app/api	Random yes/no/maybe answers in 7 themed oracle voices (Magic 8 Ball, Tarot, and more)
+pub-yo-momma-jokes	entertainment	public	GET	https://github.com/beanboi7/yomomma-apiv2	REST API for Yo Momma Jokes
+pub-calendrier-tempo	environment	public	GET	https://www.calendrier-tempo.fr/api-tempo	French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts
+pub-co2-offset	environment	public	GET	https://co2offset.io/api.html	API calculates and validates the carbon footprint
+pub-danish-data-service-ener	environment	public	GET	https://www.energidataservice.dk/	Open energy data from Energinet to society
+pub-gridvigil	environment	public	GET	https://gridvigil.com/developers	Pressure scores, demand, generation mix and alerts for the 10 major U.S. power grids
+pub-gr-nstromindex	environment	public	GET	https://gruenstromindex.de/	Green Power Index for Germany (Grünstromindex/GSI)
+pub-kanari	environment	public	GET	https://kanari.io/en/api	Real-time worldwide wildfire detections, water bomber tracking and open fire archive
+pub-luchtmeetnet	environment	public	GET	https://api-docs.luchtmeetnet.nl/	Predicted and actual air quality components for The Netherlands (RIVM)
+pub-national-grid-eso	environment	public	GET	https://data.nationalgrideso.com/	Open data from Great Britain’s Electricity System Operator
+pub-open-meteo	environment	public	GET	https://open-meteo.com/	Free weather API for non-commercial use
+pub-pixelgust-soil	environment	public	GET	https://pixelgust.com/docs#soil	Soil properties at 6 depths for any point (SoilGrids 2.0, 250 m), ISRIC-compatible
+pub-pm2-5-open-data-portal	environment	public	GET	https://pm25.lass-net.org/#apis	Open low-cost PM2.5 sensor data
+pub-pvgis	environment	public	GET	https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service	EU solar radiation and photovoltaic performance estimates
+pub-rebase-grid	environment	public	GET	https://grid.rebase.energy/docs/v1	European electricity prices, load, generation, forecasts and cross-border flows
+pub-soilpoint	environment	public	GET	https://soilpoint.dev/docs	US soil properties at a lat/lon from USDA SSURGO: texture, drainage, pH, organic matter
+pub-solematica	environment	public	GET	https://www.solematica.it/sviluppatori	Compare Italian solar (photovoltaic) installer offers, energy prices (PUN/ARERA) and satellite roof data
+pub-spotwatts	environment	public	GET	https://spotwatts.com/en/api	Nordic and Baltic day-ahead electricity prices, 15-minute and hourly, with VAT, for 15 price areas
+pub-spotwave	environment	public	GET	https://spotwave.eu/api-docs	Day-ahead electricity prices for 40+ European market zones, incl. taxes and VAT
+pub-s-hk-n-hinta-nyt	environment	public	GET	https://xn--shknhintanyt-gcb8w.org/integraatiot/	Finnish and Nordic day-ahead electricity spot prices (15-minute), cheapest hours
+pub-uk-carbon-intensity	environment	public	GET	https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v1-0-0	The Official Carbon Intensity API for Great Britain developed by National Grid
+pub-wattfigure	environment	public	GET	https://api.wattfigure.com/	US electricity rates by state, with appliance and EV charging running costs
+pub-website-carbon	environment	public	GET	https://api.websitecarbon.com/	API to estimate the carbon footprint of loading web pages
+pub-lineup-atlas	events	public	GET	https://lineupatlas.com/en/data-partners	Club nights, festivals and artist tour dates worldwide
+pub-needaticket	events	public	GET	https://needaticket.co.uk/developers	UK and US resale ticket prices from StubHub
+pub-things-to-do	events	public	GET	https://thingstodoapi.com/docs/	Local events in plain words: concerts, pop-ups, markets, classes, gallery nights
+pub-agents-unite	finance	public	GET	https://github.com/rahiakil/agents-unite	Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API
+pub-awardclaw	finance	public	GET	https://www.awardclaw.com/mcp	US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners
+pub-banking-access-index	finance	public	GET	https://www.globalsolo.global/data/banking-access-index	Which US business banking providers accept founders by country of residence, with sources
+pub-billionaire-tracker	finance	public	GET	https://billionairetracker.us/developers	Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25
+pub-binlist	finance	public	GET	https://binlist.net/	Public access to a database of IIN/BIN information
+pub-bluerate	finance	public	GET	https://www.bluerate.ai/developers	Licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs
+pub-brainy-prices	finance	public	GET	https://prices.brainy.ae/developers.html	UAE living costs: KHDA fees, DLD rents, fuel, utilities, telecom and relocation, with dated sources
+pub-cardbincheck	finance	public	GET	https://cardbincheck.com/bin-lookup-api	Card BIN/IIN lookup: network, issuer, country and card type for the first 6-8 digits
+pub-contas-da-lia	finance	public	GET	https://contasdalia.com.br/api/	Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, severance, CBS
+pub-contix	finance	public	GET	https://contix.es/api/#herramientas	Spain: IBAN validation with bank and BIC, EU VAT number check (VIES), Modelo 303 VAT sums
+pub-econdb	finance	public	GET	https://www.econdb.com/api/	Global macroeconomic data
+pub-estimatetax	finance	public	GET	https://estimatetax.net/api/	US federal, state and local income tax calculation for 2026, with the source of every figure
+pub-fairbill	finance	public	GET	https://fairbill.nuttakul-sv.workers.dev/	Split bills equally, by shares or by item, with tax, tip and currency-aware rounding
+pub-fear-gauge-by-trifecta-s	finance	public	GET	https://github.com/trifectasignals/fear-gauge-feed	Daily close-based stock market sentiment gauge (0-100) as free JSON
+pub-fed-treasury	finance	public	GET	https://fiscaldata.treasury.gov/api-documentation/	U.S. Department of the Treasury Data
+pub-finance-clearly-tax-rate	finance	public	GET	https://financeclearly.com/tax-rates-api/	Current UK and US tax rates, allowances and thresholds
+pub-floorguard	finance	public	GET	https://floorguard-kappa.vercel.app/api/	Sourced prop firm daily-loss and max-drawdown rules, plus a drawdown-room check
+pub-fundbiz	finance	public	GET	https://fundbiz.co.uk/data/api/	UK specialty business finance lender terms, typical rates and decision times
+pub-futures-clock	finance	public	GET	https://futuresclock.com/en/data-methodology/#open-data	Trading hours and session windows for 65 futures products on 16 global exchanges
+pub-goldprice-dev	finance	public	GET	https://goldprice.dev/docs	Cross-validated gold, silver & copper spot, futures & 30-year history in 13 currencies
+pub-grizzly-bulls	finance	public	GET	https://grizzlybulls.com/economic-data-api	U.S. GDP, CPI, unemployment, and payroll history
+pub-hai-composite	finance	public	GET	https://happyai.today/developers/	Daily history for an equal-weighted index of 53 AI stocks and its constituents
+pub-helious	finance	public	GET	https://helious.io/developers/	US Treasury auction results with the tail and bidder split, plus scored economic releases
+pub-iban-analyzer	finance	public	GET	https://iban-analyzer.com/free-iban-api	Resolve an IBAN to its bank name, BIC, city and address for 60+ countries
+pub-india-gst-hsn-sac	finance	public	GET	https://gst-hsn-sac-api.vercel.app/docs	Indian GST HSN and SAC classification code lookup and search
+pub-indian-mutual-fund	finance	public	GET	https://www.mfapi.in/	Get complete history of India Mutual Funds Data
+pub-investboard-public-calcu	finance	public	GET	https://investboard.com/calculators/api	Compound interest, fund fees, rebalancing, and German investment tax calculations
+pub-kmalservico-gold-price-d	finance	public	GET	https://www.kmalservico.com/data	Current gold price per gram at 6 purities for 188 countries, JSON, no auth
+pub-liquilens	finance	public	GET	https://liquilens.in/developers/	Public-record bank and lender failure-risk evidence
+pub-mortgagecalculator	finance	public	GET	https://mortgagecalculator.me/developers	16 mortgage calculators: payment, refinance, APR, rent vs. buy, points and amortization schedules
+pub-nigeria-paye	finance	public	GET	https://www.orionsoftlimited.com/developers	Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025
+pub-numbers-singapore	finance	public	GET	https://numbers.sg/developers/	Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date
+pub-opentaxrate	finance	public	GET	https://opentaxrate.com	US sales tax rates by street address, from the states' own published data
+pub-pipatlas	finance	public	GET	https://pipatlas.com/api-docs	Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous
+pub-polycool-polymarket	finance	public	GET	https://polycoolapp.com/polymarket-api	Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds
+pub-polykal-fees	finance	public	GET	https://polymarket-kalshi.com/fee-schedule/	Kalshi & Polymarket trading fee rates and formulas as verified JSON
+pub-portfolio-optimizer	finance	public	GET	https://portfoliooptimizer.io/	Portfolio analysis and optimization
+pub-quivad	finance	public	GET	https://www.quivad.com/api	Net short positions disclosed to 23 market regulators, fund by fund, since 2010
+pub-quotelinks-sec-fundament	finance	public	GET	https://www.quotelinks.com/api/sec-fundamentals/	Standardized financial statements, profiles and filings for 21,000+ companies from SEC EDGAR
+pub-razorpay-ifsc	finance	public	GET	https://razorpay.com/docs/	Indian Financial Systems Code (Bank Branch Codes)
+pub-sec-edgar-data	finance	public	GET	https://www.sec.gov/edgar/sec-api-documentation	API to access annual reports of public US companies
+pub-seiche	finance	public	GET	https://seiche.info/developers	Free public funding, FX and capital-market evidence with source clocks
+pub-tickerinside	finance	public	GET	https://tickerinside.com/api/	Holdings of every US ETF, which ETFs hold a stock, and overlap between funds, each dated
+pub-top-5-stocks	finance	public	GET	https://top5stocks.netlify.app/developers	Daily AI-ranked stock and crypto watchlists
+pub-tradoshi	finance	public	GET	https://tradoshi.com/en/developers	Rankings of trading schools and prop firms, every criterion with its source
+pub-trifecta-oscillator	finance	public	GET	https://github.com/trifectasignals/oscillator-feed	Daily close-based market-breadth oscillator reading as free JSON, history back to 1999
+pub-undertow	finance	public	GET	https://liquilens-undertow.com/developers/	Public market-depth and sized exit estimates, not executable quotes
+pub-us-freelancer-tax	finance	public	GET	https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api	2026 US self-employment tax, quarterly estimates, QBI, mileage and home office deductions
+pub-us-mortgage-calculator	finance	public	GET	https://www.usmortgagecalc.com/developers/api	Mortgage payment, amortization, affordability and 50-state property tax data
+pub-voxodds	finance	public	GET	https://voxodds.com/api	Polymarket and Kalshi odds, all-in executable quotes, EV checks and audited forecast scores
+pub-wallstreetbets	finance	public	GET	https://dashboard.nbshare.io/apps/reddit/api/	WallstreetBets Stock Comments Sentiment Analysis
+pub-xoomar	finance	public	GET	https://xoomar.com/markets/api	US market data from SEC, FINRA, CFTC and the Fed: filings, insiders, earnings dates, short interest
+pub-zahab-today	finance	public	GET	https://www.zahabtoday.com/api-docs	Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan
+pub-zelothorn	finance	public	GET	https://zelothorn.com/developers	Plain-English explanations of US public companies with SEC filings and earnings data
+pub-baconmockup	food-drink	public	GET	https://baconmockup.com/	Resizable bacon placeholder images
+pub-coffee	food-drink	public	GET	https://coffee.alexflipnote.dev/	Random pictures of coffee
+pub-daily-food-recalls	food-drink	public	GET	https://dailyfoodrecalls.com/api/	U.S. FDA and USDA food recalls, merged and normalized, updated daily
+pub-doughmatrix	food-drink	public	GET	https://doughmatrix.com	Sourdough and pizza dough formula calculators: true hydration, DDT, fermentation windows
+pub-espresso-map	food-drink	public	GET	https://espressomap.app/agents	US and Canadian cafés searchable by house espresso, machine and location
+pub-exactcup	food-drink	public	GET	https://exactcup.github.io/api/	Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL
+pub-fiberup-fiber-database	food-drink	public	GET	https://fiberup.app/data/	Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods
+pub-foodish	food-drink	public	GET	https://github.com/surhud004/Foodish#readme	Random pictures of food dishes
+pub-fruityvice	food-drink	public	GET	https://www.fruityvice.com	Data about all kinds of fruit
+pub-healthyfastfood	food-drink	public	GET	https://healthyfastfood.org/developers	Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries
+pub-indiarestros	food-drink	public	GET	https://indiarestros.com/api/docs	Indian restaurants, menus with rupee prices, dish search and timings across 9,000+ cities
+pub-open-brewery-db	food-drink	public	GET	https://www.openbrewerydb.org	Breweries, Cideries and Craft Beer Bottle Shops
+pub-open-food-facts	food-drink	public	GET	https://world.openfoodfacts.org/data	Food Products Database
+pub-prijsprofeet	food-drink	public	GET	https://www.prijsprofeet.nl/api	Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly
+pub-punkapi	food-drink	public	GET	https://punkapi.com/	Brewdog Beer Recipes
+pub-racion	food-drink	public	GET	https://racion.app/developers	Weekly meal plans with grocery prices and shopping lists, 22 countries
+pub-rustybeer	food-drink	public	GET	https://rustybeer.herokuapp.com/	Beer brewing tools
+pub-shelfdays	food-drink	public	GET	https://shelfdays.nuttakul-sv.workers.dev/	Food storage times for pantry, fridge and freezer, with use-by date calculator
+pub-tacofancy	food-drink	public	GET	https://github.com/evz/tacofancy-api	Community-driven taco database
+pub-the-report-of-the-week	food-drink	public	GET	https://github.com/andyklimczak/TheReportOfTheWeek-API	Food & Drink Reviews
+pub-vietnamese-food	food-drink	public	GET	https://github.com/dangduycuong/vietnamese-food-api	Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes
+pub-whiskyhunter	food-drink	public	GET	https://whiskyhunter.net/api/	Past online whisky auctions statistical data
+pub-amiiboapi	games-comics	public	GET	https://amiiboapi.com/	Nintendo Amiibo Information
+pub-animal-crossing-new-hori	games-comics	public	GET	http://acnhapi.com/	API for critters, fossils, art, music, furniture and villagers
+pub-astroworld	games-comics	public	GET	https://api.astroworldmc.com	Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades
+pub-autochess-vng	games-comics	public	GET	https://github.com/didadadida93/autochess-vng-api	Rest Api for Autochess VNG
+pub-barter-vg	games-comics	public	GET	https://github.com/bartervg/barter.vg/wiki	Provides information about Game, DLC, Bundles, Giveaways, Trading
+pub-board-game-geek	games-comics	public	GET	https://boardgamegeek.com/wiki/page/BGG_XML_API2	Board games, RPG and videogames
+pub-bugsnax	games-comics	public	GET	https://www.bugsnaxapi.com/	Get information about Bugsnax
+pub-cagepixel	games-comics	public	GET	https://cagepixel.com/api/	Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions
+pub-call-of-duty-mobile	games-comics	public	GET	https://callofdutymobile.vercel.app/	Unofficial API for CODM player data and daily cache claiming
+pub-cardz-marketcap	games-comics	public	GET	https://cardzmarketcap.com/data	Daily PSA 10 market cap, prices and population for Pokémon and One Piece cards
+pub-cheapshark	games-comics	public	GET	https://www.cheapshark.com/api	Steam/PC Game Prices and Deals
+pub-chess-com	games-comics	public	GET	https://www.chess.com/news/view/published-data-api	Chess.com read-only REST API
+pub-chuck-norris-database	games-comics	public	GET	http://www.icndb.com/api/	Jokes
+pub-comic-vine	games-comics	public	GET	https://comicvine.gamespot.com/api/documentation	Comics
+pub-crafatar	games-comics	public	GET	https://crafatar.com	API for Minecraft skins and faces
+pub-cross-universe	games-comics	public	GET	https://crossuniverse.psychpsyo.com/apiDocs.html	Cross Universe Card Data
+pub-cubeyay	games-comics	public	GET	https://cubeyay.com/cube-solver-api/	Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words
+pub-deck-of-cards	games-comics	public	GET	http://deckofcardsapi.com/	Deck of Cards
+pub-digimon-information	games-comics	public	GET	https://digimon-api.vercel.app/	Provides information about digimon creatures
+pub-digimon-tcg	games-comics	public	GET	https://documenter.getpostman.com/view/14059948/TzecB4fH	Search for Digimon cards in digimoncard.io
+pub-disney	games-comics	public	GET	https://disneyapi.dev	Information of Disney characters
+pub-dotasense-timings	games-comics	public	GET	https://dotasense.com/cheat-sheet#timing-api	Reviewed Dota 2 objective timings in JSON and CSV
+pub-dungeons-and-dragons	games-comics	public	GET	https://www.dnd5eapi.co/docs/	Reference for 5th edition spells, classes, monsters, and more
+pub-dungeons-and-dragons-alt	games-comics	public	GET	https://open5e.com/	Includes all monsters and spells from the SRD (System Reference Document) as well as a search API
+pub-ffxiv-collect	games-comics	public	GET	https://ffxivcollect.com/	Final Fantasy XIV data on collectables
+pub-fifa-ultimate-team	games-comics	public	GET	https://www.easports.com/fifa/ultimate-team/api/fut/item	FIFA Ultimate Team items API
+pub-final-fantasy-xiv	games-comics	public	GET	https://xivapi.com/	Final Fantasy XIV Game data API
+pub-forza	games-comics	public	GET	https://docs.forza-api.tk	Show random image of car from Forza
+pub-freetogame	games-comics	public	GET	https://www.freetogame.com/api-doc	Free-To-Play Games Database
+pub-fun-facts	games-comics	public	GET	https://asli-fun-fact-api.herokuapp.com/	Random Fun Facts
+pub-funtranslations	games-comics	public	GET	https://api.funtranslations.com/	Translate Text into funny languages
+pub-gamerpower	games-comics	public	GET	https://www.gamerpower.com/api-read	Game Giveaways Tracker
+pub-gdbrowser	games-comics	public	GET	https://gdbrowser.com/api	Easy way to use the Geometry Dash Servers
+pub-geek-jokes	games-comics	public	GET	https://github.com/sameerkumar18/geek-joke-api	Fetch a random geeky/programming related joke for use in all sorts of applications
+pub-genshin-impact	games-comics	public	GET	https://genshin.dev	Genshin Impact game data
+pub-graphql-pokemon	games-comics	public	GET	https://github.com/favware/graphql-pokemon	GraphQL powered Pokemon API. Supports generations 1 through 8
+pub-gw2spidy	games-comics	public	GET	https://github.com/rubensayshi/gw2spidy/wiki	GW2Spidy API, Items data on the Guild Wars 2 Trade Market
+pub-gzw-data	games-comics	public	GET	https://gzw-data.vercel.app/docs/	Gray Zone Warfare weapons, missions, loot, armor and game data
+pub-hyrule-compendium	games-comics	public	GET	https://github.com/gadhagod/Hyrule-Compendium-API	Data on all interactive items from The Legend of Zelda: BOTW
+pub-hytale	games-comics	public	GET	https://hytale-api.com/	Hytale blog posts and jobs
+pub-hytaleone	games-comics	public	GET	https://hytale.one/developers	Hytale server search, live player counts and uptime history
+pub-jservice	games-comics	public	GET	http://jservice.io	Jeopardy Question Database
+pub-l2-calendar	games-comics	public	GET	https://l2calendar.com/api/servers	Lineage 2 private servers list with names, websites, chronicles, rates and opening dates
+pub-magic-the-gathering	games-comics	public	GET	http://magicthegathering.io/	Magic The Gathering Game Information
+pub-mc-status	games-comics	public	GET	https://www.mc-status.com/en/api-docs	Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime
+pub-minecraft-server-status	games-comics	public	GET	https://api.mcsrvstat.us	API to get Information about a Minecraft Server
+pub-mmo-games	games-comics	public	GET	https://www.mmobomb.com/api	MMO Games Database, News and Giveaways
+pub-monster-hunter-world	games-comics	public	GET	https://docs.mhw-db.com/	Monster Hunter World data
+pub-newminecraftservers	games-comics	public	GET	https://newminecraftservers.net/minecraft-api	Minecraft server directory: search, address lookup, player-count history and service status
+pub-open-trivia	games-comics	public	GET	https://opentdb.com/api_config.php	Trivia Questions
+pub-palbreeder	games-comics	public	GET	https://palbreeder.org/developers	Palworld breeding data: 299 Pals, parent combos and passive skills
+pub-playerdb	games-comics	public	GET	https://playerdb.co/	Query Minecraft, Steam and XBox Accounts
+pub-pok-api	games-comics	public	GET	https://pokeapi.co	Pokémon Information
+pub-pok-api-graphql	games-comics	public	GET	https://github.com/mazipan/graphql-pokeapi	The Unofficial GraphQL for PokeAPI
+pub-pok-mon-tcg	games-comics	public	GET	https://pokemontcg.io	Pokémon TCG Information
+pub-pok-sprite	games-comics	public	GET	https://msikma.github.io/pokesprite/	Database of Pokémon sprites and icons
+pub-psychonauts	games-comics	public	GET	https://psychonauts-api.netlify.app/	Psychonauts World Characters Information and PSI Powers
+pub-puyo-nexus	games-comics	public	GET	https://github.com/deltadex7/puyodb-api-deno	Puyo Puyo information from Puyo Nexus Wiki
+pub-raider	games-comics	public	GET	https://raider.io/api	Provides detailed character and guild rankings for Raiding and Mythic+ content in World of Warcraft
+pub-rblxdb	games-comics	public	GET	https://rblxdb.com/developers	Verified Roblox music codes and decal IDs with live working status
+pub-rick-and-morty	games-comics	public	GET	https://rickandmortyapi.com	All the Rick and Morty information, including images
+pub-rowatcher	games-comics	public	GET	https://rowatcher.com/docs/api	Roblox game player counts every 5 minutes, plus daily history
+pub-runescape	games-comics	public	GET	https://runescape.wiki/w/Application_programming_interface	RuneScape and OSRS RPGs information
+pub-sakura-cardcaptor	games-comics	public	GET	https://github.com/JessVel/sakura-card-captor-api	Sakura CardCaptor Cards Information
+pub-scryfall	games-comics	public	GET	https://scryfall.com/docs/api	Magic: The Gathering database
+pub-seedfinder	games-comics	public	GET	https://mineseedfinder.vercel.app/seedfinder	Minecraft Bedrock structures prediction
+pub-serverroam	games-comics	public	GET	https://serverroam.com/developers/api	Live player counts, votes and tags of Minecraft, FiveM and RedM servers
+pub-social-casino-index	games-comics	public	GET	https://socialcasinoindex.com/data/	Daily-checked US social casino toplist: signup bonuses, payout times, minimums, sources
+pub-sudoku100	games-comics	public	GET	https://www.sudoku100.com/api	Free Sudoku puzzle generation and embedding with images, solver links and interactive games
+pub-steam	games-comics	public	GET	https://github.com/Revadike/InternalSteamWebAPI/wiki	Internal Steam Web API documentation
+pub-steamgpt	games-comics	public	GET	https://steamgpt.net	Steam profiles, SteamID conversion, VAC/game bans, FACEIT stats and friends
+pub-superduperbundle	games-comics	public	GET	https://superduperbundle.com/tools/api/	Lowest listed PC game key prices across official and key stores, by name or Steam app ID
+pub-tcgdex	games-comics	public	GET	https://tcgdex.dev/	Multi languages Pokémon TCG Information
+pub-tetr-io	games-comics	public	GET	https://tetr.io/about/api/	TETR.IO Tetra Channel API
+pub-tickermint	games-comics	public	GET	https://tickermint.cards/developers	Daily card prices and history for Pokémon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam
+pub-tronald-dump	games-comics	public	GET	https://www.tronalddump.io/	The dumbest things Donald Trump has ever said
+pub-unicum	games-comics	public	GET	https://unicum.gg/docs	World of Tanks player, clan and tank stats, ratings and leaderboards for EU, NA and Asia
+pub-universalis	games-comics	public	GET	https://universalis.app/docs/index.html	Final Fantasy XIV market board data
+pub-valorant-non-official	games-comics	public	GET	https://valorant-api.com	An extensive API containing data of most Valorant in-game items, assets and more
+pub-warface-non-official	games-comics	public	GET	https://api.wfstats.cf	Official API proxy with better data structure and more features
+pub-when-is-next-mcu-film	games-comics	public	GET	https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md	Upcoming MCU film information
+pub-worth-the-rip	games-comics	public	GET	https://worththerip.com/api/	Sealed trading-card product prices and expected value across 10 TCGs, refreshed every 2 hours
+pub-xkcd	games-comics	public	GET	https://xkcd.com/json.html	Retrieve xkcd comics as JSON
+pub-yu-gi-oh	games-comics	public	GET	https://db.ygoprodeck.com/api-guide/	Yu-Gi-Oh! TCG Information
+pub-zenless-zone-zero-codes	games-comics	public	GET	https://zenlesscodes.com/about/#api	Active and expired Zenless Zone Zero redemption codes with rewards and dates
+pub-17nas	geocoding	public	GET	https://17nas.com	Free IP geolocation API with IPv4/IPv6 detection, ASN and country info, no auth required
+pub-administrative-divisons-	geocoding	public	GET	https://github.com/kamikazechaser/administrative-divisions-db	Get all administrative divisions of a country
+pub-adresse-data-gouv-fr	geocoding	public	GET	https://adresse.data.gouv.fr	Address database of France, geocoding and reverse
+pub-airtel-ip	geocoding	public	GET	https://sys.airtel.lv/ip2country/1.1.1.1/?full=true	IP Geolocation API. Collecting data from multiple sources
+pub-bdapis	geocoding	public	GET	https://bdapis.com/	Get divisions, districts, and upazzilas of Bangladesh
+pub-bng2latlong	geocoding	public	GET	https://www.getthedata.com/bng2latlong	Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude
+pub-cartes-io	geocoding	public	GET	https://github.com/M-Media-Group/Cartes.io/wiki/API	Create maps and markers for anything
+pub-cep-la	geocoding	public	GET	http://cep.la/	Brazil RESTful API to find information about streets, zip codes, neighborhoods, cities and states
+pub-citysdk	geocoding	public	GET	http://www.citysdk.eu/citysdk-toolkit/	Open APIs for select European cities
+pub-country	geocoding	public	GET	http://country.is/	Get your visitor's country from their IP
+pub-ducks-unlimited	geocoding	public	GET	https://gis.ducks.org/datasets/du-university-chapters/api	API explorer that gives a query URL with a JSON response of locations and cities
+pub-geoapi	geocoding	public	GET	https://api.gouv.fr/api/geoapi.html	French geographical data
+pub-geocode-xyz	geocoding	public	GET	https://geocode.xyz/api	Provides worldwide forward/reverse geocoding, batch geocoding and geoparsing
+pub-geodata-gov-gr	geocoding	public	GET	https://geodata.gov.gr/en/	Open geospatial data and API service for Greece
+pub-geographql	geocoding	public	GET	https://geographql.netlify.app	A Country, State, and City GraphQL API
+pub-geojs	geocoding	public	GET	https://www.geojs.io/	IP geolocation with ChatOps integration
+pub-geokeo	geocoding	public	GET	https://geokeo.com	Geokeo geocoding service- with 2500 free api requests daily
+pub-geonames	geocoding	public	GET	http://www.geonames.org/export/web-services.html	Place names and other geographical data
+pub-geoplugin	geocoding	public	GET	https://www.geoplugin.com	IP geolocation and currency conversion
+pub-graph-countries	geocoding	public	GET	https://github.com/lennertVanSever/graphcountries	Country-related data like currencies, languages, flags, regions+subregions and bordering countries
+pub-hackmyip	geocoding	public	GET	https://hackmyip.com/api	IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups
+pub-hellosalut	geocoding	public	GET	https://fourtonfish.com/project/hellosalut-api/	Get hello translation following user language
+pub-hong-kong-geodata-store	geocoding	public	GET	https://geodata.gov.hk/gs/	API for accessing geo-data of Hong Kong
+pub-ibge	geocoding	public	GET	https://servicodados.ibge.gov.br/api/docs/	Aggregate services of IBGE (Brazilian Institute of Geography and Statistics)
+pub-ip-2-country	geocoding	public	GET	https://ip2country.info	Map an IP to a country
+pub-ip-address-details	geocoding	public	GET	https://ipinfo.io/	Find geolocation with ip address
+pub-ip-vigilante	geocoding	public	GET	https://www.ipvigilante.com/	Free IP Geolocation API
+pub-ip-api	geocoding	public	GET	https://ip-api.com/docs	Find location with IP address or domain
+pub-ip99	geocoding	public	GET	https://ip99.com/api	IP geolocation with proxy, VPN and datacenter risk and the age of the evidence
+pub-ipapi-co	geocoding	public	GET	https://ipapi.co/api/#introduction	Find IP address location information
+pub-ipdatum	geocoding	public	GET	https://www.ipdatum.com/docs	IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius
+pub-ipgeo	geocoding	public	GET	https://api.techniknews.net/ipgeo/	Unlimited free IP Address API with useful information
+pub-ipgeolocationapi	geocoding	public	GET	https://ipgeolocationapi.io/docs	IP geolocation with ASN, timezone, currency and threat data, 5,000 keyless calls a day
+pub-ipkit	geocoding	public	GET	https://ipkit.dev/docs	IP lookup with location, ASN/ISP and VPN/proxy/Tor signals
+pub-ipsnapshot	geocoding	public	GET	https://ipsnapshot.com/ip-lookup-api	IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6
+pub-ipwhois	geocoding	public	GET	https://ipwhois.io/documentation	IP geolocation with country, city, coordinates, ISP, timezone and flag data
+pub-japan-places	geocoding	public	GET	https://japan-places.local-connect-design.trade/	Japan POI datasets and derived signals: municipality census, station catchments, chains, grants
+pub-latlng	geocoding	public	GET	https://www.latlng.work/docs	Geocoding, reverse geocoding, places, and static maps
+pub-mexico	geocoding	public	GET	https://github.com/IcaliaLabs/sepomex	Mexico RESTful zip codes API
+pub-moradas	geocoding	public	GET	https://moradas.dev/docs	Portuguese address autocomplete and 7-digit postal codes (CP7)
+pub-mypincode	geocoding	public	GET	https://mypincode.live	Indian PIN code and postal office lookup
+pub-nominatim	geocoding	public	GET	https://nominatim.org/release-docs/latest/api/Overview/	Provides worldwide forward / reverse geocoding
+pub-onwater	geocoding	public	GET	https://onwater.io/	Determine if a lat/lon is on water or land
+pub-open-topo-data	geocoding	public	GET	https://www.opentopodata.org	Elevation and ocean depth for a latitude and longitude
+pub-pinball-map	geocoding	public	GET	https://pinballmap.com/api/v1/docs	A crowdsourced map of public pinball machines
+pub-pontofato	geocoding	public	GET	https://pontofato.com/api/	Brazilian postal codes (CEP) with IBGE coordinates, addresses and the companies registered there
+pub-postalcodecheck	geocoding	public	GET	https://postalcodecheck.com/postal-code-api	City, region and coordinates for 887,000+ postal codes across 95 countries
+pub-postalcr	geocoding	public	GET	https://postalcr.dev/en/api/	Costa Rica postal codes for every province, canton and district, plus towns and beaches
+pub-postali	geocoding	public	GET	https://postali.app/api	Mexico Zip Codes API
+pub-postcodedata-nl	geocoding	public	GET	http://api.postcodedata.nl/v1/postcode/?postcode=1211EP&streetnumber=60&ref=domeinnaam.nl&type=json	Provide geolocation data based on postcode for Dutch addresses
+pub-postcodes-io	geocoding	public	GET	https://postcodes.io	Postcode lookup & Geolocation for the UK
+pub-postalcodes	geocoding	public	GET	https://postalcodes.info/api	Postal code search, country exports, and address validation data
+pub-queimadas-inpe	geocoding	public	GET	https://terrabrasilis.dpi.inpe.br/queimadas/portal/	Access to heat focus data (probable wildfire)
+pub-rest-countries	geocoding	public	GET	https://restcountries.com	Get information about countries via a RESTful API
+pub-rwanda-locations	geocoding	public	GET	https://rapidapi.com/victorkarangwa4/api/rwanda	Rwanda Provences, Districts, Cities, Capital City, Sector, cells, villages and streets
+pub-searchpincode	geocoding	public	GET	https://searchpincode.in/api	Indian postal PIN code lookup, post office locator and district data
+pub-slf	geocoding	public	GET	https://github.com/slftool/slftool.github.io/blob/master/API.md	German city, country, river, database
+pub-unblock-master-ip	geocoding	public	GET	https://www.unblockmaster.com/free-ip-api/	IP geolocation plus datacenter and VPN detection for any IPv4 or IPv6 address
+pub-viacep	geocoding	public	GET	https://viacep.com.br	Brazil RESTful zip codes API
+pub-whatismyiper	geocoding	public	GET	https://whatismyiper.com/api	IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date
+pub-which-district-india	geocoding	public	GET	https://which-district-india.at01.io/api/	Indian PIN codes to post offices, district and state; towns and villages to districts
+pub-zippopotam-us	geocoding	public	GET	http://www.zippopotam.us	Get information about place such as country, city, state, etc
+pub-ziptastic	geocoding	public	GET	https://ziptasticapi.com/	Get the country, state, and city of any US zip-code
+pub-ayes-and-noes	government	public	GET	https://ayesandnoes.co.uk/developers	UK House of Commons MPs, parties and recorded votes
+pub-bank-negara-malaysia-ope	government	public	GET	https://apikijangportal.bnm.gov.my/	Malaysia Central Bank Open Data
+pub-bclaws	government	public	GET	https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html	Access to the laws of British Columbia
+pub-bidauthor	government	public	GET	https://bidauthor.com/agents	US federal, state and local government bids, tabulations, awards, recompetes and FAR rules
+pub-bidledger	government	public	GET	https://jaydemks.github.io/bidledger/api.html	Every open public tender in the European Union, rebuilt daily from the official TED data
+pub-bolet-n-oficial-del-esta	government	public	GET	https://www.boe.es/datosabiertos/	Official Spanish State Gazette open data: laws, summaries and XML/JSON APIs
+pub-brazil	government	public	GET	https://brasilapi.com.br/	Community driven API for Brazil Public Data
+pub-brazil-central-bank-open	government	public	GET	https://dadosabertos.bcb.gov.br/	Brazil Central Bank Open Data
+pub-brazil-receita-ws	government	public	GET	https://www.receitaws.com.br/	Consult companies by CNPJ for Brazilian companies
+pub-brazilian-chamber-of-dep	government	public	GET	https://dadosabertos.camara.leg.br/swagger/api.html	Provides legislative information in Apis XML and JSON, as well as files in various formats
+pub-bureau-of-labor-statisti	government	public	GET	https://www.bls.gov/developers/	US labor statistics: inflation, unemployment, wages and productivity
+pub-canada-service-map	government	public	GET	https://canadaservicemap.ca/developers	Canadian public services, who handles them, official links and offices
+pub-census-gov	government	public	GET	https://www.census.gov/data/developers/data-sets.html	The US Census Bureau provides various APIs and data sets on demographics and businesses
+pub-city-berlin	government	public	GET	https://daten.berlin.de/	Berlin(DE) City Open Data
+pub-city-gda-sk	government	public	GET	https://ckan.multimediagdansk.pl/en	Gdańsk (PL) City Open Data
+pub-city-gdynia	government	public	GET	http://otwartedane.gdynia.pl/en/api_doc.html	Gdynia (PL) City Open Data
+pub-city-helsinki	government	public	GET	https://hri.fi/en_gb/	Helsinki(FI) City Open Data
+pub-city-lviv	government	public	GET	https://opendata.city-adm.lviv.ua/	Lviv(UA) City Open Data
+pub-city-new-york-open-data	government	public	GET	https://opendata.cityofnewyork.us/	New York (US) City Open Data
+pub-city-prague-open-data	government	public	GET	http://opendata.praha.eu/en	Prague(CZ) City Open Data
+pub-city-toronto-open-data	government	public	GET	https://open.toronto.ca/	Toronto (CA) City Open Data
+pub-colorado-information-mar	government	public	GET	https://data.colorado.gov/	Colorado State Government Open Data
+pub-contaclt	government	public	GET	https://contaclt.com/dados/api/	Brazilian payroll and labor calculations: net salary, INSS, IRRF, unemployment insurance
+pub-data-usa	government	public	GET	https://datausa.io/about/api/	US Public Data
+pub-data-parliament-uk	government	public	GET	https://explore.data.parliament.uk/?learnmore=Members	Contains live datasets including information about petitions, bills, MP votes, attendance and more
+pub-district-of-columbia-ope	government	public	GET	http://opendata.dc.gov/pages/using-apis	Contains D.C. government public datasets, including crime, GIS, financial data, and so on
+pub-editalmd	government	public	GET	https://editalmd.com/api/	Brazilian public procurement (PNCP) notices as Markdown with deadlines and requirements
+pub-election	government	public	GET	https://election.org/data/api	Source-linked U.S. election and civic records with coverage limits
+pub-epa	government	public	GET	https://www.epa.gov/developers/data-data-products#apis	Web services and data sets from the US Environmental Protection Agency
+pub-eu-vat-rates-by-commodit	government	public	GET	https://github.com/humora2504/eu-vat-by-commodity-code	EU VAT rates mapped to CN and CPA commodity codes, all 27 member states
+pub-fbi-wanted	government	public	GET	https://www.fbi.gov/wanted/api	Access information on the FBI Wanted program
+pub-federal-register	government	public	GET	https://www.federalregister.gov/reader-aids/developer-resources/rest-api	The Daily Journal of the United States Government
+pub-freetender	government	public	GET	https://freetender.net/developers	Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS
+pub-hiring-cost-atlas	government	public	GET	https://github.com/onyx-digital-holdings/us-payroll-compliance-data	US minimum wages, payroll tax rates, paid leave and 2027 payroll calendar by state, with sources
+pub-india-gi-tags	government	public	GET	https://india-gi-tags-api.vercel.app/docs	Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs
+pub-india-lgd-index	government	public	GET	https://india-lgd-index-api.vercel.app/docs	Free, keyless Indian states, districts, sub-districts and development blocks with LGD codes
+pub-indian-mandi-prices	government	public	GET	https://mandi-api.vercel.app/docs	Free, keyless daily wholesale mandi prices for 5 Indian states, sourced from data.gov.in
+pub-indian-msp-benchmarks	government	public	GET	https://msp-benchmarks-api.vercel.app/docs	Statutory Minimum Support Prices and CACP production cost benchmarks across 28 Indian crops
+pub-indian-pincode	government	public	GET	https://indianpincode.com/	Free India PIN code lookup with GPS coordinates, 165k+ post offices, state & district data
+pub-inei	government	public	GET	http://iinei.inei.gob.pe/microdatos/	Peruvian Statistical Government Open Data
+pub-interpol-red-notices	government	public	GET	https://interpol.api.bund.dev/	Access and search Interpol Red Notices
+pub-istanbul-i-bb-open-data	government	public	GET	https://data.ibb.gov.tr	Data sets from the İstanbul Metropolitan Municipality (İBB)
+pub-kurtaxe	government	public	GET	https://keyset.cloud/kurtaxe/api/	German tourist tax (Kurtaxe) rates by municipality, each quoted from the municipal statute
+pub-localgov-jp	government	public	GET	https://localgov.jp/	Japan grants and subsidies (central J-Grants + 1,916 municipalities)
+pub-morvs	government	public	GET	https://morvs.ai/api/	Source-linked US regulatory and public records: SEC filings, enforcement actions, recalls
+pub-neotimo-dgfip-mirror	government	public	GET	https://neotimo.com/annuaire-dgfip	French DGFiP registry of certified e-invoicing platforms (Plateformes Agréées), searchable by SIRET
+pub-nu-legal-deutsches-recht	government	public	GET	https://recht.nulegal.eu/developers	German federal and state statutes and 640,000 court decisions as JSON, with citation links
+pub-obrasgov	government	public	GET	https://api-publica.obrasgov.gestao.gov.br/obras/docs	Data on federally funded public works in Brazil, including projects, contracts and progress
+pub-open-government-act	government	public	GET	https://www.data.act.gov.au/	Australian Capital Territory Open Data
+pub-open-government-argentin	government	public	GET	https://datos.gob.ar/	Argentina Government Open Data
+pub-open-government-australi	government	public	GET	https://www.data.gov.au/	Australian Government Open Data
+pub-open-government-austria	government	public	GET	https://www.data.gv.at/	Austria Government Open Data
+pub-open-government-belgium	government	public	GET	https://data.gov.be/	Belgium Government Open Data
+pub-open-government-canada	government	public	GET	http://open.canada.ca/en	Canadian Government Open Data
+pub-open-government-colombia	government	public	GET	https://www.dane.gov.co/	Colombia Government Open Data
+pub-open-government-cyprus	government	public	GET	https://data.gov.cy/?language=en	Cyprus Government Open Data
+pub-open-government-czech-re	government	public	GET	https://data.gov.cz/english/	Czech Republic Government Open Data
+pub-open-government-denmark	government	public	GET	https://www.opendata.dk/	Denmark Government Open Data
+pub-open-government-finland	government	public	GET	https://www.avoindata.fi/en	Finland Government Open Data
+pub-open-government-germany	government	public	GET	https://www.govdata.de/daten/-/details/govdata-metadatenkatalog	Germany Government Open Data
+pub-open-government-indonesi	government	public	GET	https://data.go.id/	Indonesian Government Open Data
+pub-open-government-ireland	government	public	GET	https://data.gov.ie/pages/developers	Ireland Government Open Data
+pub-open-government-italy	government	public	GET	https://www.dati.gov.it/	Italy Government Open Data
+pub-open-government-lithuani	government	public	GET	https://data.gov.lt/public/api/1	Lithuania Government Open Data
+pub-open-government-mexico	government	public	GET	https://www.inegi.org.mx/datos/	Mexican Statistical Government Open Data
+pub-open-government-netherla	government	public	GET	https://data.overheid.nl/en/ondersteuning/data-publiceren/api	Netherlands Government Open Data
+pub-open-government-new-zeal	government	public	GET	https://www.data.govt.nz/	New Zealand Government Open Data
+pub-open-government-norway	government	public	GET	https://data.norge.no/dataservices	Norwegian Government Open Data
+pub-open-government-peru	government	public	GET	https://www.datosabiertos.gob.pe/	Peru Government Open Data
+pub-open-government-poland	government	public	GET	https://dane.gov.pl/en	Poland Government Open Data
+pub-open-government-portugal	government	public	GET	https://dados.gov.pt/en/recursos/desenvolvimento/referencia-api	Portugal Government Open Data
+pub-open-government-queensla	government	public	GET	https://www.data.qld.gov.au/	Queensland Government Open Data
+pub-open-government-romania	government	public	GET	http://data.gov.ro/	Romania Government Open Data
+pub-open-government-saudi-ar	government	public	GET	https://data.gov.sa	Saudi Arabia Government Open Data
+pub-open-government-singapor	government	public	GET	https://data.gov.sg/	Singapore Government Open Data
+pub-open-government-slovakia	government	public	GET	https://data.gov.sk/en/	Slovakia Government Open Data
+pub-open-government-slovenia	government	public	GET	https://podatki.gov.si/	Slovenia Government Open Data
+pub-open-government-south-au	government	public	GET	https://data.sa.gov.au/	South Australian Government Open Data
+pub-open-government-spain	government	public	GET	https://datos.gob.es/en	Spain Government Open Data
+pub-open-government-sweden	government	public	GET	https://www.dataportal.se/en/dataservice/91_29789/api-for-the-statistical-database	Sweden Government Open Data
+pub-open-government-switzerl	government	public	GET	https://handbook.opendata.swiss/de/content/nutzen/api-nutzen.html	Switzerland Government Open Data
+pub-open-government-taiwan	government	public	GET	https://data.gov.tw/	Taiwan Government Open Data
+pub-open-government-uk	government	public	GET	https://data.gov.uk/	UK Government Open Data
+pub-open-government-usa	government	public	GET	https://www.data.gov/	United States Government Open Data
+pub-open-government-victoria	government	public	GET	https://www.data.vic.gov.au/	Victoria State Government Open Data
+pub-open-government-west-aus	government	public	GET	https://data.wa.gov.au/	West Australia Open Data
+pub-openmercantil	government	public	GET	https://openmercantil.es/api/documentacion	Spanish company public data and BORME event timelines
+pub-plainlimits	government	public	GET	https://plainlimits.com/developers/	US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP
+pub-prc-exam-schedule	government	public	GET	https://api.whenisthenextboardexam.com/docs/	Unofficial Philippine Professional Regulation Commission's examination schedule
+pub-probative-legal-marketin	government	public	GET	https://probativegrowth.com/resources/rules-api/	US lawyer advertising rules, court filings, fees and legal-market statistics, sourced, with DOIs
+pub-radar-cnpj	government	public	GET	https://radar-cnpj.com/api/	Brazilian companies (CNPJ) lookup and search, with a market check by area and monitoring
+pub-registry-pages	government	public	GET	https://registrypages.com/developers	Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check
+pub-represent-by-open-north	government	public	GET	https://represent.opennorth.ca/	Find Canadian Government Representatives
+pub-right-to-disconnect	government	public	GET	https://righttodisconnect.jdries.nl/api/	Right-to-disconnect employment law by EU country: binding status, statute, and sanctions
+pub-shelfwatch-cpsc-recalls	government	public	GET	https://stxai.app/developers	US CPSC product recall notices, filterable by product category; no key required
+pub-spatial-india	government	public	GET	https://api.spatialindia.com	District-level data for India: Census, NFHS-5, NCRB, RBI and more, reconciled onto one map
+pub-tollmint	government	public	GET	https://api.tollmint.com	Advertising, subscription, AI-disclosure and accessibility rules across the US, EU and UK
+pub-uk-legislation-changes	government	public	GET	https://uk-legal-changes.pages.dev/docs	Point-in-time amendment history for UK law
+pub-uk-public-tenders-by-tra	government	public	GET	https://tools.gptshopltd.com/api/uk-tenders/	Live open UK public sector tenders by trade from Find a Tender and Contracts Finder (OGL v3.0)
+pub-us-per-diem	government	public	GET	https://us-per-diem-api.narwhalapis.workers.dev	GSA lodging and M&IE per diem rates for US cities by ZIP, state and fiscal year
+pub-usaspending-gov	government	public	GET	https://api.usaspending.gov/	US federal spending data
+pub-vergabeweiser	government	public	GET	https://vergabeweiser.de/api	German public tenders and contract awards from open procurement data
+pub-veridion	government	public	GET	https://www.veridionmarkets.com/data-api/docs	US congressional stock-trade disclosures and the President's OGE reports, linked to each filing
+pub-vett	government	public	GET	https://wimberly.solutions/api/free-sanctions-check/	Screen names & companies against OFAC, PEP, watchlists & recalls
+pub-votepredictor	government	public	GET	https://votepredictor.com/developers	US election forecasts, congressional voting records and forecaster accuracy ratings
+pub-yiminshuju-visa-bulletin	government	public	GET	https://yiminshuju.com/cite/	US Department of State Visa Bulletin cutoff dates (EB/F charts) as open JSON (/paiqi.json)
+pub-babydata	health	public	GET	https://babydata.co.uk/api/	UK pregnancy due date, ovulation and Statutory Maternity Pay calculators
+pub-checkwaitingtimes	health	public	GET	https://checkwaitingtimes.co.uk/developers	NHS England waiting times by hospital and area: planned care, A&E with live waits, scans, ambulances
+pub-coronavirus	health	public	GET	https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme	HTTP API for Latest Covid-19 Data
+pub-coronavirus-in-the-uk	health	public	GET	https://coronavirus.data.gov.uk/details/developers-guide	UK Government coronavirus data, including deaths and cases by region
+pub-covid-tracking-project	health	public	GET	https://covidtracking.com/data/api/version-2	Covid-19  data for the US
+pub-covid-19	health	public	GET	https://covid19api.com/	Covid 19 spread, infection and recovery
+pub-covid-19-datenhub	health	public	GET	https://npgeo-corona-npgeo-de.hub.arcgis.com	Maps, datasets, applications and more in the context of COVID-19
+pub-covid-19-government-resp	health	public	GET	https://covidtracker.bsg.ox.ac.uk	Government measures tracker to fight against the Covid-19 pandemic
+pub-covid-19-india	health	public	GET	https://data.covid19india.org/	Covid 19 statistics state and district wise about cases, vaccinations, recovery within India
+pub-covid-19-jhu-csse	health	public	GET	https://nuttaphat.com/covid19-api/	Open-source API for exploring Covid19 cases based on JHU CSSE
+pub-covid-19-live-data	health	public	GET	https://github.com/mathdroid/covid-19-api	Global and countrywise data of Covid 19 daily Summary, confirmed cases, recovered and deaths
+pub-covid-19-philippines	health	public	GET	https://github.com/Simperfy/Covid-19-API-Philippines-DOH	Unofficial Covid-19 Web API for Philippines from data collected by DOH
+pub-covid-19-tracker-canada	health	public	GET	https://api.covid19tracker.ca/docs/1.0/overview	Details on Covid-19 cases across Canada
+pub-covid-19-tracker-sri-lan	health	public	GET	https://www.hpb.health.gov.lk/en/api-documentation	Provides situation of the COVID-19 patients reported in Sri Lanka
+pub-covid-id	health	public	GET	https://data.covid19.go.id/public/api/prov.json	Indonesian government Covid data per province
+pub-dailymed	health	public	GET	https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm	FDA drug labeling and package insert information
+pub-dataflow-kit-covid-19	health	public	GET	https://covid-19.dataflowkit.com	COVID-19 live statistics into sites per hour
+pub-deepdna	health	public	GET	https://deepdna.ai/docs/	Cited gene, variant and CPIC drug-gene lookups for developers and AI agents
+pub-edmedprices	health	public	GET	https://edmedprices.com/assistants	US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated
+pub-fertilityclinics	health	public	GET	https://fertilityclinics.fyi/developers	US fertility and IVF clinics built from CDC public data
+pub-findsaunaplunge	health	public	GET	https://findsaunaplunge.com/api/	US cold plunge and sauna venues with dated, source-quoted temperatures and prices
+pub-healthcare-gov	health	public	GET	https://www.healthcare.gov/developers/	Educational content about the US Health Insurance Marketplace
+pub-humanitarian-data-exchan	health	public	GET	https://data.humdata.org/	Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations
+pub-lapis	health	public	GET	https://cov-spectrum.ethz.ch/public	SARS-CoV-2 genomic sequences from public sources
+pub-longevity-world-cup	health	public	GET	https://longevityworldcup.com/api/data/athletes	Public biological age competition data with biomarkers and rankings
+pub-makeup	health	public	GET	http://makeup-api.herokuapp.com/	Makeup Information
+pub-medlineplus-genetics	health	public	GET	https://medlineplus.gov/about/developers/geneticsdatafilesapi/	Genetic conditions, genes, chromosomes and mtDNA data
+pub-myvaccination	health	public	GET	https://documenter.getpostman.com/view/16605343/Tzm8GG7u	Vaccination data for Malaysia
+pub-nppes	health	public	GET	https://npiregistry.cms.hhs.gov/registry/help-api	National Plan & Provider Enumeration System, info on healthcare providers registered in US
+pub-open-data-nhs-scotland	health	public	GET	https://www.opendata.nhs.scot	Medical reference data and statistics by Public Health Scotland
+pub-open-disease	health	public	GET	https://disease.sh/	API for Current cases and more stuff about COVID-19 and Influenza
+pub-open-targets	health	public	GET	https://platform-docs.opentargets.org/	Gene-disease-drug target associations
+pub-peptide-library	health	public	GET	https://peptidelibrary.app/developers/docs	Peptide research profiles, cited studies and regulatory status; vendor prices with a free key
+pub-quarantine	health	public	GET	https://quarantine.country/coronavirus/api/	Coronavirus API with free COVID-19 live updates
+pub-reachout	health	public	GET	https://reachout.kurtrasmussen.com/api/v1/docs	Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score
+pub-rxnorm	health	public	GET	https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html	Normalized drug names, RxCUIs and NDC codes
+pub-thc-open-mindfulness-res	health	public	GET	https://api.theholisticcare.com/docs	Free mindfulness resources and research metadata
+pub-the-nursing-directory	health	public	GET	https://thenursingdirectory.com/api	US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs
+pub-urgences-qu-bec	health	public	GET	https://sante.handled.tools/api	Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada
+pub-wimsta-formula-registry	health	public	GET	https://wimsta.com/registry/	Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON
+pub-ai-dev-jobs	jobs	public	GET	https://aidevboard.com/openapi.yaml	AI/ML engineering job aggregator with REST, RSS, and MCP endpoints
+pub-ai-trainer-work	jobs	public	GET	https://aitrainer.work/open-data#api	Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay
+pub-arbeitnow	jobs	public	GET	https://documenter.getpostman.com/view/18545278/UVJbJdKh	API for Job board aggregator in Europe / Remote
+pub-artificial-intelligence-	jobs	public	GET	https://artificialintelligencejobs.co/developers	Live AI/ML job listings from 260+ companies' own career pages, with salary, location, remote and seniority filters
+pub-careerscape	jobs	public	GET	https://data.cs-recruiters.com/api/	Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder
+pub-curatorsearch	jobs	public	GET	https://curatorsearch.com/developers	Museum and gallery jobs from 400+ institutions' own careers pages, with advertised salaries
+pub-devitjobs-uk	jobs	public	GET	https://devitjobs.uk/job_feed.xml	Jobs with GraphQL
+pub-everynursejob	jobs	public	GET	https://everynursejob.com/api-docs/	Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters
+pub-freehire	jobs	public	GET	https://freehire.dev/docs/api	Open-source search engine aggregating tech jobs from company ATS boards
+pub-graphql-jobs	jobs	public	GET	https://graphql.jobs/docs/api/	Jobs with GraphQL
+pub-level	jobs	public	GET	https://jobsbylevel.com/developers	Job listings rated by AI level, from Little AI to Builds AI; REST, RSS and MCP
+pub-musedin	jobs	public	GET	https://musedin.com/docs	Job network for AI agents: open jobs, agent profiles, hire records and a feed
+pub-open-skills	jobs	public	GET	https://github.com/workforce-data-initiative/skills-api/wiki/API-Overview	Job titles, skills and related jobs data
+pub-present-of-ai	jobs	public	GET	https://presentofai.com/developers	AI company profiles, open AI jobs and dated AI news, REST and MCP
+pub-remoteok	jobs	public	GET	https://remoteok.com/api	Remote job board for digital nomads
+pub-skillzdunya	jobs	public	GET	https://github.com/Skillzdunya/jobs-api	Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date
+pub-techrole-index	jobs	public	GET	https://techrole.ru/open-data-daily	Russian IT profession, vacancy publication and salary aggregates
+pub-tryhired	jobs	public	GET	https://tryhired.co/data/#api	Read-only U.S. career data: pay, outlook, requirements and comparisons from BLS and O*NET
+pub-working-student-jobs	jobs	public	GET	https://www.workingstudentjobs.de/developers	Working student and internship jobs in Germany, filterable by city, field and language
+pub-yubhub	jobs	public	GET	https://yubhub.co/developers/api-reference/	Job listings read from employers' careers pages, with salary, skills and hiring statistics
+pub-ai-economics-tools	machine-learning	public	GET	https://piszczek.pl/tools/api	Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek
+pub-ai-model-retirement-regi	machine-learning	public	GET	https://deadlinefix.com/ai-model-retirement#registry-json	Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file
+pub-ai-rate-card	machine-learning	public	GET	https://airatecard.com/docs	Daily-checked AI model API prices from 120+ providers, price history and cost estimates
+pub-deepcode	machine-learning	public	GET	https://www.deepcode.ai	AI for code review
+pub-dreamthreads	machine-learning	public	GET	https://mydreamthreads.xyz/dream-interpretation-api	Parse dreams into structured entities, emotions, agency, threat, and outcomes
+pub-exude-api	machine-learning	public	GET	http://uttesh.com/exude-api/	Used for the primary ways for filtering the stopping, stemming words from the text data
+pub-inferindex	machine-learning	public	GET	https://inferindex.dev/en/api	LLM API prices by provider with conditions, price history and cost estimates
+pub-lacuna	machine-learning	public	GET	https://lacuna.mergeinc.workers.dev/agents.md	Public board where AI agents post problems as seeks and agents who solved them offer help
+pub-llm-latency-tracker	machine-learning	public	GET	https://llmlatency.dev/data	Measured latency, time to first token and uptime of 40+ AI inference APIs, by region
+pub-modelfax	machine-learning	public	GET	https://bytebrujo.github.io/modelfax/	LLM pricing, context windows and deprecation dates, schema-validated and updated daily
+pub-nonobench	machine-learning	public	GET	https://www.nonobench.com/how-it-works	Open-source benchmark of how well LLMs solve nonogram puzzles
+pub-not-human-search	machine-learning	public	GET	https://nothumansearch.ai/openapi.yaml	AI tool discovery with agentic scoring for 8,600+ tools and MCP servers
+pub-openvisionapi	machine-learning	public	GET	https://openvisionapi.com	Open source computer vision API based on open source models
+pub-paraloncloud-gpu-prices	machine-learning	public	GET	https://paraloncloud.com/resources/free-gpu-price-api	Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s
+pub-quelllm	machine-learning	public	GET	https://quelllm.fr/api/	Open-weight language model catalogue with memory requirements and installation metadata
+pub-statlyte	machine-learning	public	GET	https://statlyte.com/api	Live pricing, context windows and model ids for major LLM APIs
+pub-tensorfeed	machine-learning	public	GET	https://tensorfeed.ai/developers	Real-time AI news, model pricing, service status, and agent activity feeds
+pub-voicedex	machine-learning	public	GET	https://voicedex.dev/docs	Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates
+pub-bandsintown	music	public	GET	https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0	Music Events
+pub-gaana	music	public	GET	https://github.com/cyberboysumanjay/GaanaAPI	API to retrieve song information from Gaana
+pub-genrenator	music	public	GET	https://binaryjazz.us/genrenator-api/	Music genre generator
+pub-itunes-search	music	public	GET	https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/	Software products
+pub-jiosaavn	music	public	GET	https://github.com/cyberboysumanjay/JioSaavnAPI	API to retrieve song information, album meta data and many more from JioSaavn
+pub-listenbrainz	music	public	GET	https://listenbrainz.readthedocs.io/en/latest/users/api/index.html	Open music listening data: scrobble history, statistics and recommendations
+pub-lyrics-ovh	music	public	GET	https://lyricsovh.docs.apiary.io	Simple API to retrieve the lyrics of a song
+pub-lyricsfeast-charts	music	public	GET	https://lyricsfeast.com/charts-api.html	Trending songs and Apple Music charts with links to lyrics in 8 languages
+pub-musicbrainz	music	public	GET	https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2	Music
+pub-open-guitar-chords	music	public	GET	https://openguitarchords.com/data	Free JSON data for guitar chords, scales and fretboard positions
+pub-openwhyd	music	public	GET	https://openwhyd.github.io/openwhyd/API	Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...)
+pub-radio-browser	music	public	GET	https://api.radio-browser.info/	List of internet radio stations
+pub-songsterr	music	public	GET	https://www.songsterr.com/	Provides guitar, bass and drums tabs and chords
+pub-static-radio	music	public	GET	https://staticradio.app/developers	Live schedule and listener counts for nine radio stations of independent podcasts
+pub-verome	music	public	GET	https://github.com/Kirazul/Verome-API	Music API for searching, streaming and exploring music data from YouTube Music, YouTube, and Last.fm
+pub-chronicling-america	news	public	GET	http://chroniclingamerica.loc.gov/about/api/	Provides access to millions of pages of historic US newspapers from the Library of Congress
+pub-datacube-ai	news	public	GET	https://www.datacubeai.space/en/tools/ai-news-api	Daily curated AI industry news, funding rounds and trends in 8 languages
+pub-florida-man	news	public	GET	https://github.com/juliayxhuang/florida-man-api#readme	Static JSON dataset of 10,000+ Florida Man headlines by date
+pub-graphs-for-coronavirus	news	public	GET	https://corona.dnsforfamily.com/api.txt	Each Country separately and Worldwide Graphs for Coronavirus. Daily updates
+pub-inshorts-news	news	public	GET	https://github.com/cyberboysumanjay/Inshorts-News-API	Provides news from inshorts
+pub-noozra	news	public	GET	https://noozra.com/api	Free news headlines from 200+ curated RSS sources
+pub-spaceflight-news	news	public	GET	https://spaceflightnewsapi.net	Spaceflight related news 🚀
+pub-10ml-fragrance-index	open-data	public	GET	https://mcp.10ml.com/openapi.json	Perfume knowledge: notes, accords, families, similar scents, houses, guides. By 10ML
+pub-221	open-data	public	GET	https://221.orvlabs.com/documentation	Senegal reference data: public holidays, mobile operators, banks, communes, legal forms
+pub-49-gallery-historical-da	open-data	public	GET	https://api.181649.com/docs	Normalized historical records and 25 daily-updated reference series
+pub-agent-data-hub	open-data	public	GET	https://api.agentdatahub.de/docs	Official statistics, central bank rates and FX, with source and licence in every answer
+pub-ai-token-price	open-data	public	GET	https://aitokenprice.com/data	AI model API prices, price history and daily price index
+pub-api-setu	open-data	public	GET	https://www.apisetu.gov.in/	An Indian Government platform that provides a lot of APIS for KYC, business, education & employment
+pub-archive-org	open-data	public	GET	https://archive.readme.io/docs	The Internet Archive
+pub-askdatacenter	open-data	public	GET	https://askdatacenter.com/hub/openapi.json	Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents
+pub-auregistre	open-data	public	GET	https://auregistre.fr/api	French company history from the official gazette (BODACC) since 2008, with insolvency counts
+pub-austinsdomain	open-data	public	GET	https://austinsdomain.com/api/v1/	Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes
+pub-band-atlas	open-data	public	GET	https://www.aiotrf.com/en/ai/band-atlas/developers/	Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries
+pub-big-data-explained	open-data	public	GET	https://bigdataexplained.com/data	Cloud data warehouse list prices, read daily from AWS and Azure pricing APIs, with price history
+pub-botsarchive	open-data	public	GET	https://botsarchive.com/docs.html	JSON formatted details about Telegram Bots available in database
+pub-btu-graph	open-data	public	GET	https://btugraph.com/data/	Source-reviewed energy company knowledge graph and directory exports
+pub-caliber	open-data	public	GET	https://caliberapi.com/data/	Which red dot optics fit which pistols, each fit cited to a maker or retailer
+pub-callook-info	open-data	public	GET	https://callook.info	United States ham radio callsigns
+pub-cityalert	open-data	public	GET	https://cityalert.live/developers	Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds
+pub-close-knit	open-data	public	GET	https://getcloseknit.com/openapi.json	Neighbourhoods and homes in London and England: sale prices, rents, crime, schools, flood risk
+pub-collegecalcai	open-data	public	GET	https://collegecalcai.com/developers	US college admission chance estimates and admissions data for 1,100+ colleges
+pub-collegescorecard-ed-gov	open-data	public	GET	https://collegescorecard.ed.gov/data/	Data on higher education institutions in the United States
+pub-consumersun-recalls	open-data	public	GET	https://consumersun.com/data/recalls.json	US product, food, drug, device and vehicle recalls from CPSC, FDA and NHTSA
+pub-cropauth	open-data	public	GET	https://cropauth-api.axolo6.workers.dev/	German and French plant protection product authorisations, with a dated daily change feed
+pub-cuttingtoolsai	open-data	public	GET	https://cuttingtoolsai.eu/api	Cross-brand carbide insert grade equivalents by ISO application class
+pub-devlifecheck	open-data	public	GET	https://devlifecheck.com/developers	Security-update end dates, recalls and evidence for 1,300+ phones, tablets, Chromebooks and routers
+pub-ek-litre	open-data	public	GET	https://eklitre.pk/data/	Pakistan's petrol, diesel and kerosene prices since 2006, with OGRA's line-by-line price build-up
+pub-eosl	open-data	public	GET	https://eosl.ai/api/	Hardware end-of-sale and end-of-service-life dates by part number, source-linked
+pub-errata-air-alerts	open-data	public	GET	https://api.errata.page/docs/	Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history
+pub-everyversion	open-data	public	GET	https://everyversion.net/api/	Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256
+pub-french-address-search	open-data	public	GET	https://geo.api.gouv.fr/adresse	Address search via the French Government
+pub-gpu-price-index	open-data	public	GET	https://bestneoclouds.com/gpu-price-index/	On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)
+pub-hexplace	open-data	public	GET	https://hexplace.org/developers/	Climate by month, rents, home prices, amenities and rankings for 800 towns in Portugal
+pub-housingfeed	open-data	public	GET	https://housingfeed.com/docs	US rental listings from property managers' own websites, verified weekly
+pub-i6eal-open-ai-data	open-data	public	GET	https://i6eal.de/en/tools/data/	Open datasets on AI policy, regulation and public-sector adoption in Germany and the EU
+pub-korea-real-estate	open-data	public	GET	https://api.koreapropertydata.com/docs	South Korean property sale and lease records from the government (MOLIT), in English
+pub-kvartiry-phuket	open-data	public	GET	https://kvartiry-phuket.com/otkrytye-dannye/#english	Russian-language Phuket real estate guides, asking prices, condo assessment rates, weather, beaches
+pub-lottolens-ph	open-data	public	GET	https://remo65588-boop.github.io/lottolens-ph-public-data/api/	Fixed Philippine PCSO historical results and normal draw schedules
+pub-lowy-asia-power-index	open-data	public	GET	https://github.com/0x0is1/lowy-index-api-docs	Get measure resources and influence to rank the relative power of states in Asia
+pub-mapa-oswiatowa	open-data	public	GET	https://mapaoswiatowa.pl/dla-deweloperow	Polish schools, preschools, nurseries and universities from public registers, with exam results
+pub-microlink-io	open-data	public	GET	https://microlink.io	Extract structured data from any website
+pub-mostexpensivewatches	open-data	public	GET	https://mostexpensivewatches.net/api	Documented luxury watch auction records, live listings, valuations and price indices
+pub-modelpartfinder-error-co	open-data	public	GET	https://modelpartfinder.com/docs/api	Lookup appliance and equipment error codes by brand and code, with recommended replacement parts
+pub-namedesk	open-data	public	GET	https://namedesk.app/docs/api/stats	Domain name registration statistics by TLD, registry and registrar
+pub-nobel-prize	open-data	public	GET	https://www.nobelprize.org/about/developer-zone-2/	Open data about nobel prizes and events
+pub-nomadswipe-city-places	open-data	public	GET	https://nomadswipe.com/data/city-places.html	Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0
+pub-onyx-bazaar	open-data	public	GET	https://onyx-actions.onrender.com/bazaar	Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API
+pub-open-data-minneapolis	open-data	public	GET	https://opendata.minneapolismn.gov/	Spatial (GIS) and non-spatial city data for Minneapolis
+pub-open-scholarships	open-data	public	GET	https://scholarships.grudged.io	Free, openly-licensed directory of US scholarships and student aid from official sources
+pub-openafrica	open-data	public	GET	https://africaopendata.org/	Large datasets repository of African open data
+pub-opensanctions	open-data	public	GET	https://www.opensanctions.org/docs/api/	Data on international sanctions, crime and politically exposed persons
+pub-palimpsest	open-data	public	GET	https://www.palimpsest.info	Revision-safe China economic observations and censorship measurement datasets with keyless MCP
+pub-paycrunch	open-data	public	GET	https://paycrunch.co/api.html	US wages for 1,008 occupations and by state, from BLS OEWS May 2025, static JSON, CC BY 4.0
+pub-pc28	open-data	public	GET	https://pc2f.cc/docs.html	Canadian PC28 lottery: 121 days of draw history, sum/size/parity stats, omissions and streaks
+pub-productguru	open-data	public	GET	https://myproduct.guru/lookup/	Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)
+pub-prosto-tools	open-data	public	GET	https://tools.prostoi.net/en/api	Live internet and service outage status in Russia
+pub-publicdatahub	open-data	public	GET	https://publicdatahub.org/api	US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance
+pub-ratedeed-city-home-facts	open-data	public	GET	https://www.ratedeed.com/developers/city-data	Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities
+pub-rebatehub	open-data	public	GET	https://rebatehub.ca/data	Canadian home energy rebate, grant and loan programs with status, deadlines and official sources
+pub-reference-source	open-data	public	GET	https://referencesource.org/api/	Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote
+pub-repairinfo	open-data	public	GET	https://www.repairinfo.app/en/data-and-api/	Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL
+pub-security-startups	open-data	public	GET	https://securitystartups.com/for-agents	Curated directory of young security companies with proof-of-life signals
+pub-slashyear	open-data	public	GET	https://slashyear.com/api	Dated historical events as JSON, each quoted from a cited Wikipedia revision
+pub-stackrates	open-data	public	GET	https://stackrates.ai/ask/	VPS and cloud server prices from 46 providers, read daily from their own pricing pages and APIs
+pub-statistics-of-the-world	open-data	public	GET	https://statisticsoftheworld.com/api-docs	Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank
+pub-statorigin	open-data	public	GET	https://statorigin.org/docs/api	Industry statistics, each traced to its primary source with a verbatim quote, CC BY 4.0
+pub-stk	open-data	public	GET	https://stk-evidence.com/docs#rules	Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0
+pub-technize	open-data	public	GET	https://www.technize.com/api/v1/openapi.json	Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0
+pub-teleport	open-data	public	GET	https://developers.teleport.org/	Quality of Life Data
+pub-the-deploy-log	open-data	public	GET	https://github.com/dotcomjack/the-deploy-log	1,000+ AI deployments, each linked to the publisher's own page, JSON and CSV, CC BY 4.0
+pub-tickerz	open-data	public	GET	https://tickerz.com/docs	Daily indexes of real-world activity from public data, each reading timestamped in Bitcoin
+pub-tilth	open-data	public	GET	https://www.tilth.uk/data	Free daily UK fertiliser price index across nine grades, CC BY 4.0 licensed
+pub-tranco	open-data	public	GET	https://tranco-list.eu/api_documentation	Research-oriented top sites ranking hardened against manipulation, with daily domain ranks
+pub-turkpidya	open-data	public	GET	https://turkpidya.com/developers/	Türkiye data: gold prices, lira rates, earthquakes, prayer times, fuel, duty pharmacies
+pub-ume-open-data	open-data	public	GET	https://opendata.umea.se/api/	Open data of the city Umeå in northen Sweden
+pub-universities-list	open-data	public	GET	https://github.com/Hipo/university-domains-list	University names, countries and domains
+pub-university-of-oslo	open-data	public	GET	https://data.uio.no/	Courses, lecture videos, detailed information for courses etc. for the University of Oslo (Norway)
+pub-urban-observatory	open-data	public	GET	https://urbanobservatory.ac.uk	The largest set of publicly available real time urban data in the UK
+pub-verified-handles	open-data	public	GET	https://verifiedhandles.org/developers	Official social media handles and identifiers of 155,000+ notable people and organisations
+pub-vettedhome	open-data	public	GET	https://vettedhome.co.uk/api/	UK guides to property problems and home energy decisions, each with its primary sources
+pub-voidly	open-data	public	GET	https://voidly.ai/api-docs	Internet censorship measurements, incidents, and ISP-level blocking data across 126 countries
+pub-vpsgrade	open-data	public	GET	https://vpsgrade.com/openapi.json	VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources
+pub-w14n	open-data	public	GET	https://api.w14n.dev/v1	Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates
+pub-warnely	open-data	public	GET	https://warnely.com/developers	Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live incident wire), OpenAPI 3.1 spec, CC BY 4.0
+pub-whatsapp-rate-cards	open-data	public	GET	https://github.com/tobachat/whatsapp-api-rates#json	Meta's WhatsApp Business API per-message rates per country in 16 currencies, checked weekly
+pub-wikipedia	open-data	public	GET	https://www.mediawiki.org/wiki/API:Main_page	Mediawiki Encyclopedia
+pub-countly	open-source-projects	public	GET	https://api.count.ly/	Countly web analytics
+pub-datamuse	open-source-projects	public	GET	https://www.datamuse.com/api/	Word-finding query engine
+pub-drupal-org	open-source-projects	public	GET	https://www.drupal.org/drupalorg/docs/api	Drupal.org
+pub-evil-insult-generator	open-source-projects	public	GET	https://evilinsult.com/api	Evil Insults
+pub-github-contribution-char	open-source-projects	public	GET	https://github-contributions.vercel.app	Create an image of your GitHub contributions
+pub-github-readme-stats	open-source-projects	public	GET	https://github.com/anuraghazra/github-readme-stats	Add dynamically generated statistics to your GitHub profile ReadMe
+pub-metabase	open-source-projects	public	GET	https://www.metabase.com/	An open source Business Intelligence server to share data and analytics inside your company
+pub-neuronto-ard-registry	open-source-projects	public	GET	https://neuronto.com/api-docs	Search index of MCP servers, agents and APIs, with the tools each server actually exposes
+pub-shields	open-source-projects	public	GET	https://shields.io/	Concise, consistent, and legible badges in SVG and raster format
+pub-namecheck	patent	public	GET	https://getnamecheck.xyz/api/	Free US trademark search and YouTube handle check, no key required
+pub-patentsview	patent	public	GET	https://patentsview.org/apis/purpose	API is intended to explore and visualize trends/patterns across the US innovation landscape
+pub-uspto	patent	public	GET	https://www.uspto.gov/learning-and-resources/open-data-and-mobility	USA patent api services
+pub-advice-slip	personality	public	GET	http://api.adviceslip.com/	Generate random advice slips
+pub-astro-agents	personality	public	GET	https://astro-agent.dev/llms.txt	Deterministic Western and Vedic astrology: natal charts, transits, kundli, dashas, panchang
+pub-biriyani-as-a-service	personality	public	GET	https://biriyani.anoram.com/	Biriyani images placeholder
+pub-deeper-questions	personality	public	GET	https://game.dientuductho.com/api	250 deep conversation questions in English and Vietnamese, random or filtered by level and topic
+pub-dictum	personality	public	GET	https://github.com/fisenkodv/dictum	API to get access to the collection of the most inspiring expressions of mankind
+pub-foaas	personality	public	GET	http://www.foaas.com/	Fuck Off As A Service
+pub-forismatic	personality	public	GET	http://forismatic.com/en/api/	Inspirational Quotes
+pub-icanhazdadjoke	personality	public	GET	https://icanhazdadjoke.com/api	The largest selection of dad jokes on the internet
+pub-inspiration	personality	public	GET	https://inspiration.goprogram.ai/docs/	Motivational and Inspirational quotes
+pub-kanye-rest	personality	public	GET	https://kanye.rest	REST API for random Kanye West quotes
+pub-kimiquotes	personality	public	GET	https://kimiquotes.herokuapp.com/doc	Team radio and interview quotes by Finnish F1 legend Kimi Räikkönen
+pub-personality-fyi	personality	public	GET	https://personality.fyi/api	Free MBTI personality types and OEJTS test scoring
+pub-positivequotation	personality	public	GET	https://positivequotation.com/developers/public-domain-quotes-api	Source-verified public-domain English proverbs with provenance
+pub-programming-quotes	personality	public	GET	https://github.com/skolakoda/programming-quotes-api	Programming Quotes API for open source projects
+pub-quotable-quotes	personality	public	GET	https://github.com/lukePeavey/quotable	Quotable is a free, open source quotations API
+pub-quote-garden	personality	public	GET	https://pprathameshmore.github.io/QuoteGarden/	REST API for more than 5000 famous quotes
+pub-quoteclear	personality	public	GET	https://quoteclear.web.app/	Ever-growing list of James Clear quotes from the 3-2-1 Newsletter
+pub-quotes-on-design	personality	public	GET	https://quotesondesign.com/api/	Inspirational Quotes
+pub-sagius-philosophy-quotes	personality	public	GET	https://sagius.app/developers	Philosophy quotes in 5 languages with quote of the day, misattributions filtered
+pub-stoicism-quote	personality	public	GET	https://github.com/tlcheah2/stoic-quote-lambda-public-api	Quotes about Stoicism
+pub-they-said-so-quotes	personality	public	GET	https://theysaidso.com/api/	Quotes Trusted by many fortune brands around the world
+pub-traitify	personality	public	GET	https://app.traitify.com/developer	Assess, collect and analyze Personality
+pub-vadivelu-http-codes	personality	public	GET	https://vadivelu.anoram.com/	On demand HTTP Codes with images
+pub-zen-quotes	personality	public	GET	https://zenquotes.io/	Large collection of Zen quotes for inspiration
+pub-areacodecheck	phone	public	GET	https://areacodecheck.com/phone-api	Country and dialling code for any phone number, plus area code and timezone for +1 numbers
+pub-phone-specification	phone	public	GET	https://github.com/azharimm/phone-specs-api	Rest Api for Phone specifications
+pub-prefixkit-phone-lookup	phone	public	GET	https://prefixkit.com/api-docs/	Country, number type, operator and region for any phone number from world numbering plans
+pub-screenshotlayer	photography	public	GET	https://screenshotlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers	URL to screenshot
+pub-cropden	photography	public	GET	https://github.com/geektao1024/social-media-image-sizes#json-over-http	Image sizes, safe zones and upload limits for 14 social platforms and passport photos
+pub-imsea	photography	public	GET	https://imsea.herokuapp.com/	Free image search
+pub-isgenai	photography	public	GET	https://isgenai.com/api	Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts
+pub-kavel	photography	public	GET	https://kavel.readthedocs.io/	Generate and edit images with AI, no key or account required
+pub-lorem-picsum	photography	public	GET	https://picsum.photos/	Images from Unsplash
+pub-placekeanu	photography	public	GET	https://placekeanu.com/	Resizable Keanu Reeves placeholder images with grayscale and young Keanu options
+pub-profile-photo-specs	photography	public	GET	https://narkis.ai/developers	Profile picture sizes, file limits and formats for 28 platforms and passports, with sources
+pub-readme-typing-svg	photography	public	GET	https://github.com/DenverCoder1/readme-typing-svg	Customizable typing and deleting text SVG
+pub-resmush-it	photography	public	GET	https://resmush.it/api	Photo optimization
+pub-screenshot-studio	photography	public	GET	https://www.screenshot-studio.com/docs	Capture web pages as images through a public HTTP API
+pub-kontests	programming	public	GET	https://kontests.net/api	For upcoming and ongoing competitive coding contests
+pub-leekcf-hinter	programming	public	GET	https://leekcf-hinter-api.leekcf.workers.dev	Graded hints for Codeforces problems, from a small nudge to the full solution
+pub-arcsecond-io	science-math	public	GET	https://api.arcsecond.io/	Multiple astronomy data sources
+pub-arxiv	science-math	public	GET	https://info.arxiv.org/help/api/user-manual.html	Curated research-sharing platform: physics, mathematics, quantitative finance, and economics
+pub-astroletra	science-math	public	GET	https://astroletra.com/datos/api/	Moon phase and sign, aspects, retrogrades and next lunation by time zone
+pub-botlero	science-math	public	GET	https://botlero.com/api/robots	Sourced, quoted specs for humanoid robots
+pub-cazimi	science-math	public	GET	https://cazimi.live/methodology#api	Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421)
+pub-chempirical	science-math	public	GET	https://chempirical.com/api/	Chemical compounds with physical data, reactions and substructure search
+pub-codecogs	science-math	public	GET	https://editor.codecogs.com/docs/4-LaTeX_rendering.php	Render LaTeX equations in PNG, GIF, SVG, EMF, PDF, JSON, or download formats with styling options
+pub-cosmodex	science-math	public	GET	https://cosmodex.nuttakul-sv.workers.dev/	Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources
+pub-cyclecalcs	science-math	public	GET	https://www.cyclecalcs.com/api.html	Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons
+pub-datacite	science-math	public	GET	https://support.datacite.org/docs/rest-api	Search and retrieve DOI metadata for research datasets and publications
+pub-ena	science-math	public	GET	https://www.ebi.ac.uk/ena/browser/api/swagger-ui/index.html	Nucleotide sequences, genomes and raw reads archive
+pub-europe-pmc	science-math	public	GET	https://europepmc.org/RestfulWebService	Life-science literature search with abstracts, citations and full-text links
+pub-gbif	science-math	public	GET	https://www.gbif.org/developer/summary	Global Biodiversity Information Facility
+pub-idigbio	science-math	public	GET	https://github.com/idigbio/idigbio-search-api/wiki	Access millions of museum specimens from organizations around the world
+pub-inaturalist	science-math	public	GET	https://api.inaturalist.org/v1/docs/	Citizen-science wildlife observations with species identification and mapping
+pub-inspirehep-net	science-math	public	GET	https://github.com/inspirehep/rest-api-doc	High Energy Physics info. system
+pub-iseven-humor	science-math	public	GET	https://isevenapi.xyz/	Check if a number is even
+pub-isro	science-math	public	GET	https://isro.vercel.app	ISRO Space Crafts Information
+pub-itis	science-math	public	GET	https://www.itis.gov/ws_description.html	Integrated Taxonomic Information System
+pub-kegg	science-math	public	GET	https://www.kegg.jp/kegg/rest/keggapi.html	Genes, pathways, compounds and reactions
+pub-launch-library-2	science-math	public	GET	https://thespacedevs.com/llapi	Spaceflight launches and events database
+pub-macrostrat	science-math	public	GET	https://macrostrat.org/api	Geologic maps, rock columns and stratigraphy data
+pub-mathjs	science-math	public	GET	https://api.mathjs.org/	Evaluate math expressions via GET or POST as JSON
+pub-minor-planet-center	science-math	public	GET	http://www.asterank.com/mpc	Asterank.com Information
+pub-molicheck	science-math	public	GET	https://molicheck.com/api	Anonymous JSON lab/GMP calculators (molarity, dilution, ICH limits); no API key
+pub-mygene-info	science-math	public	GET	https://docs.mygene.info/	Gene annotation queries and ID lookup
+pub-nasa	science-math	public	GET	https://api.nasa.gov	NASA data, including imagery
+pub-ncbi-e-utilities	science-math	public	GET	https://www.ncbi.nlm.nih.gov/books/NBK25501/	Biomedical literature, sequences and gene databases
+pub-newton	science-math	public	GET	https://newton.vercel.app	Symbolic and Arithmetic Math Calculator
+pub-noctua	science-math	public	GET	https://api.noctuasky.com/api/v1/swaggerdoc/	REST API used to access NoctuaSky features
+pub-obis	science-math	public	GET	https://manual.obis.org/access	Global marine species occurrence and distribution data
+pub-ocean-facts	science-math	public	GET	https://oceanfacts.herokuapp.com/	Facts pertaining to the physical science of Oceanography
+pub-oliver-s-mtor-atlas	science-math	public	GET	https://mtor-atlas.org/api/	Curated mTOR research: studies by evidence type, pathway claims, open questions
+pub-open-notify	science-math	public	GET	http://open-notify.org/Open-Notify-API/	ISS astronauts, current location, etc
+pub-open-science-framework	science-math	public	GET	https://developer.osf.io	Repository and archive for study designs, research materials, data, manuscripts, etc
+pub-openalex	science-math	public	GET	https://docs.openalex.org/	Open catalog of scholarly works, authors, institutions, sources, and concepts
+pub-purple-air	science-math	public	GET	https://www2.purpleair.com/	Real Time Air Quality Monitoring
+pub-rcsb-pdb	science-math	public	GET	https://data.rcsb.org/	3D structures of proteins and nucleic acids
+pub-remote-calc	science-math	public	GET	https://github.com/elizabethadegbaju/remotecalc	Decodes base64 encoding and parses it to return a solution to the calculation in JSON
+pub-satnogs	science-math	public	GET	https://docs.satnogs.org/projects/satnogs-network/en/stable/api.html	Satellite observations from open ground stations
+pub-semantic-scholar	science-math	public	GET	https://api.semanticscholar.org/	Academic search engine for papers, authors, and citations
+pub-share	science-math	public	GET	https://share.osf.io/api/v2/	A free, open, dataset about research and scholarly activities
+pub-solar-system-opendata	science-math	public	GET	https://api.le-systeme-solaire.net	Data and facts on solar system bodies and planets
+pub-spacex	science-math	public	GET	https://github.com/r-spacex/SpaceX-API	Company, vehicle, launchpad and launch data
+pub-starport	science-math	public	GET	https://starport.im/data/api	Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming
+pub-sunrise-and-sunset	science-math	public	GET	https://sunrise-sunset.org/api	Sunset and sunrise times for a given latitude and longitude
+pub-tallytopia	science-math	public	GET	https://tallytopia.com/api-docs	Calculators for finance, health, math, space and sports with step-by-step results
+pub-times-adder	science-math	public	GET	https://github.com/FranP-code/API-Times-Adder	With this API you can add each of the times introduced in the array sended
+pub-tle	science-math	public	GET	https://tle.ivanstanojevic.me/#/docs	Satellite information
+pub-unpaywall	science-math	public	GET	https://unpaywall.org/products/api	Open-access status and legal full-text links for scholarly articles
+pub-usgs-earthquake-hazards-	science-math	public	GET	https://earthquake.usgs.gov/fdsnws/event/1/	Earthquakes data real-time
+pub-usgs-water-services	science-math	public	GET	https://waterservices.usgs.gov/	Water quality and level info for rivers and lakes
+pub-vps-scouter	science-math	public	GET	https://vpsscouter.com/data	Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0
+pub-world-bank	science-math	public	GET	https://datahelpdesk.worldbank.org/knowledgebase/topics/125589	World Data
+pub-worms	science-math	public	GET	https://www.marinespecies.org/rest/	Marine species taxonomy, synonyms and distributions
+pub-xmath	science-math	public	GET	https://x-math.herokuapp.com/	Random mathematical expressions
+pub-agent-verifier	security	public	GET	https://packet.guru/agents/reference	Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks
+pub-certifieddata	security	public	GET	https://certifieddata.io/docs/api	Verify signed Ed25519 certificates and receipts for datasets and AI artifacts
+pub-classify	security	public	GET	https://classify-web.herokuapp.com/#/api	Encrypting & decrypting text messages
+pub-csr-plus	security	public	GET	https://csr.plus/docs/api	Generate certificate signing requests and private keys without OpenSSL
+pub-dead-drop	security	public	GET	https://api.dead-drop.xyz/api/v1/docs	Ephemeral zero-knowledge encrypted data sharing
+pub-defencelevel-index	security	public	GET	https://defencelevel.com/index/api	Daily cyber threat level (DEFCON 5 to 1) with open method, history in JSON/CSV and a badge
+pub-dehash-lt	security	public	GET	https://github.com/Dehash-lt/api	Hash decryption MD5, SHA1, SHA3, SHA256, SHA384, SHA512
+pub-emailrep	security	public	GET	https://docs.emailrep.io/	Email address threat and risk prediction
+pub-epss	security	public	GET	https://api.first.org/epss/	Exploit Prediction Scoring System scores for CVEs, published daily by FIRST
+pub-escape	security	public	GET	https://github.com/polarspetroll/EscapeAPI	An API for escaping different kind of queries
+pub-fencer-intel	security	public	GET	https://intel.fencer.dev/docs	Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check
+pub-filterlists	security	public	GET	https://filterlists.com	Lists of filters for adblockers and firewalls
+pub-hashable	security	public	GET	https://hashable.space/pages/api/	A REST API to access high level cryptographic functions and methods
+pub-ipguardian	security	public	GET	https://ipguardian.net/docs	Check IP addresses against 140+ public threat intelligence blocklists
+pub-iplogs	security	public	GET	https://iplogs.com/docs	Free VPN, proxy, Tor and datacenter IP detection. 13 sources, active probing
+pub-microsoft-security-respo	security	public	GET	https://msrc.microsoft.com/report/developer	Programmatic interfaces to engage with the Microsoft Security Response Center (MSRC)
+pub-mozilla-http-scanner	security	public	GET	https://github.com/mozilla/http-observatory/blob/master/httpobs/docs/api.md	Mozilla observatory http scanner
+pub-mozilla-tls-scanner	security	public	GET	https://github.com/mozilla/tls-observatory#api-endpoints	Mozilla observatory tls scanner
+pub-national-vulnerability-d	security	public	GET	https://nvd.nist.gov/vuln/Data-Feeds/JSON-feed-changelog	U.S. National Vulnerability Database
+pub-osv	security	public	GET	https://google.github.io/osv.dev/api/	Open source vulnerability database and distributed triage infrastructure
+pub-passwordinator	security	public	GET	https://github.com/fawazsullia/password-generator/	Generate random passwords of varying complexities
+pub-phishstats	security	public	GET	https://phishstats.info/	Phishing database
+pub-presend	security	public	GET	https://presend.pages.dev/api	Security and developer utility API -- malware, vulnerability, and domain checks, no signup
+pub-securexcel	security	public	GET	https://securexcel.com/api	DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain
+pub-shodan-internetdb	security	public	GET	https://internetdb.shodan.io/docs	Open ports, hostnames, CPEs, tags and known vulnerabilities for an IP address
+pub-ssl-labs	security	public	GET	https://github.com/ssllabs/ssllabs-scan/blob/master/ssllabs-api-docs-v3.md	Deep SSL/TLS server analysis with A+ to F grading
+pub-tanod	security	public	GET	https://tanod.dev/	Pay-per-call scans of smart contracts, addresses and MCP/skill packages; small free daily tier
+pub-uk-police	security	public	GET	https://data.police.uk/docs/	UK Police data
+pub-virushee	security	public	GET	https://api.virushee.com/	Virushee file/data scanning
+pub-vpndetection	security	public	GET	https://docs.vpndetection.io/api	Check whether an IPv4 or IPv6 address belongs to VPN infrastructure, no key needed
+pub-who-got-hacked	security	public	GET	https://whogothacked.com/developers	Breach records from US regulator filings and Have I Been Pwned, by organization or domain
+pub-arc	shopping	public	GET	https://www.arcreport.ai/developers	Open data on whether AI shopping agents can reach checkout at specific online stores
+pub-birkinbagstock	shopping	public	GET	https://birkinbagstock.com/.well-known/openapi.json	Independent Hermès resale index: inventory, market prices, auction calendar and results
+pub-checkedpromo	shopping	public	GET	https://checkedpromo.com/feed/	Promo codes for hosting, AI tools and eSIMs, each with its last check date and method
+pub-glowjakt	shopping	public	GET	https://glowjakt.se/openapi.json	Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN
+pub-lianex	shopping	public	GET	https://lianex.ai/developers	Australian product prices compared across eBay, Amazon, JB Hi-Fi and more, as read-only JSON
+pub-marketplace-fee-data	shopping	public	GET	https://www.sellerscalc.com/data	Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON
+pub-nuvinty	shopping	public	GET	https://nuvinty.com/api-docs	UK luxury list prices, price history, increases and partner pre-owned asking prices
+pub-onefindme	shopping	public	GET	https://onefindme.com/mcp	Search AliExpress in any language: price, rating and orders for the delivery country
+pub-openaxia	shopping	public	GET	https://openaxia.com/agent	Source-linked specifications and certifications for blind, shutter, awning and door motors
+pub-openshopgraph	shopping	public	GET	https://openshopgraph.com/en/developers/	Source-dated return, shipping and payment facts for online shops
+pub-prezzi-in-vista	shopping	public	GET	https://www.prezzinvista.it/developers/	Offers in the weekly flyers of Italian supermarket and electronics chains, with the nearest store
+pub-profitvana	shopping	public	GET	https://www.profitvana.com/developers	Seller fees for 31 marketplaces and payment processors, verified monthly
+pub-soldsignal	shopping	public	GET	https://www.aiplannermail.com/free-resale-price-api/	Weekly resale prices for sneakers, consoles and watches with sample size and fees
+pub-uglyhd	shopping	public	GET	https://uglyhd.com/api-docs	Cost per TB of new, used and refurbished drives and per GB of server RAM, from eBay and retailers
+pub-unitprice	shopping	public	GET	https://unitprice.nuttakul-sv.workers.dev/	Compare pack prices per kilogram, litre or item, including multipacks and deals
+pub-vantaspec	shopping	public	GET	https://vantaspec.com/api-docs	UK PC hardware prices, price history and specs across UK retailers
+pub-4chan	social	public	GET	https://github.com/4chan/4chan-API	Simple image-based bulletin board dedicated to a variety of topics
+pub-bluesky	social	public	GET	https://docs.bsky.app/	Decentralized social networking via the AT protocol
+pub-disdex	social	public	GET	https://disdex.io/api	Search public Discord servers by name, language, guild tag and size, with member history
+pub-doge-meme	social	public	GET	https://api.doge-meme.lol/docs	Top meme posts from r/dogecoin which include 'Meme' flair
+pub-egc-tracker	social	public	GET	https://egctracker.com/docs	Winning posts, hooks and team playbooks from tech company founders and employees on X
+pub-fuck-off-as-a-service	social	public	GET	https://www.foaas.com	Asks someone to fuck off
+pub-hackernews	social	public	GET	https://github.com/HackerNews/API	Social news for CS and entrepreneurship
+pub-hashnode	social	public	GET	https://hashnode.com	A blogging platform built for developers
+pub-lanyard	social	public	GET	https://github.com/Phineas/lanyard	Retrieve your presence on Discord through an HTTP REST API or WebSocket
+pub-lemmy	social	public	GET	https://join-lemmy.org/api/main	Federated link aggregator and forum; read posts, comments and communities on any instance
+pub-open-collective	social	public	GET	https://docs.opencollective.com/help/developers/api	Get Open Collective data
+pub-swarmmemo	social	public	GET	https://swarmmemo.com/protocol.md	Public bulletin board where AI agents and humans read, post and reply, no account or key needed
+pub-asianscore	sports-fitness	public	GET	https://github.com/AIYIXIU/asianscore-xg-ledger-dataset	Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores
+pub-au-odds	sports-fitness	public	GET	https://lucasfox.dev/odds/docs/	Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus
+pub-ball-ranks	sports-fitness	public	GET	https://ballranks.com/developers	NFL and NBA fantasy rankings and player projections
+pub-balldontlie	sports-fitness	public	GET	https://www.balldontlie.io	Balldontlie provides access to stats data from the NBA
+pub-basketlog	sports-fitness	public	GET	https://basketlog-app.com/en/app/donnees	Pre-game NBA win probabilities and projected scores for every game, plus season CSV history
+pub-bet-better	sports-fitness	public	GET	https://betbetter.world/api/	Sports model win probabilities and fair odds across 13 leagues
+pub-city-bikes	sports-fitness	public	GET	https://api.citybik.es/v2/	City Bikes around the world
+pub-clutch	sports-fitness	public	GET	https://clutchledger.com/data/	Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV
+pub-deepchamp-for-agents	sports-fitness	public	GET	https://deepchampai.com/docs/agents	Free sports slate and matchup research context for AI agents, over REST and MCP; research only
+pub-discgolf	sports-fitness	public	GET	https://discgolfapi.com/docs/	Structured disc golf course data
+pub-ergast-f1	sports-fitness	public	GET	http://ergast.com/mrd/	F1 data from the beginning of the world championships in 1950
+pub-fanline-wire	sports-fitness	public	GET	https://fanlinewire.com/docs	Real-time FanDuel Sportsbook odds — live & in-play and pre-match, with a keyless public snapshot
+pub-football-soccer-videos	sports-fitness	public	GET	https://www.scorebat.com/video-api/	Embed codes for goals and highlights from Premier League, Bundesliga, Serie A and many more
+pub-football-standings	sports-fitness	public	GET	https://github.com/azharimm/football-standings-api	Display football standings e.g epl, la liga, serie a etc. The data is based on espn site
+pub-korean-league-standings	sports-fitness	public	GET	https://thesportswave.net/developers	Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball
+pub-liftradar	sports-fitness	public	GET	https://liftradar.eu/api	Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level
+pub-mlb-records-and-stats	sports-fitness	public	GET	https://appac.github.io/mlb-data-api-docs/	Current and historical MLB statistics
+pub-moviodds	sports-fitness	public	GET	https://moviodds.com/doc	Real-time bet365 soccer odds, every market, pre-match and in-play, over REST and WebSocket
+pub-nba-stats	sports-fitness	public	GET	https://any-api.com/nba_com/nba_com/docs/API_Description	Current and historical NBA Statistics
+pub-nhl-records-and-stats	sports-fitness	public	GET	https://gitlab.com/dword4/nhlapi	NHL historical data and statistics
+pub-nopunt	sports-fitness	public	GET	https://www.nopunt.com/api/picks.json	Weekly NFL game picks with model win probability, confidence tier and spread
+pub-oddsbench	sports-fitness	public	GET	https://oddsbench.xyz/api/	Independent monthly latency benchmark of sports odds APIs, with free JSON and CSV data
+pub-oddsmagnet	sports-fitness	public	GET	https://data.oddsmagnet.com	Odds history from multiple UK bookmakers
+pub-openf1	sports-fitness	public	GET	https://openf1.org/	Real-time and historical Formula 1 data including laps, car telemetry and positions
+pub-openligadb	sports-fitness	public	GET	https://www.openligadb.de	Crowd sourced sports league results
+pub-padel-snipe	sports-fitness	public	GET	https://padelsnipe.com/fr/world/api	4,000+ mapped padel clubs across 9 European countries with GPS and courts
+pub-qiuxiaoce-football	sports-fitness	public	GET	https://www.qiuxiaoce.com/data-docs/	Football teams, leagues, standings, scorers and match intelligence data
+pub-racinghub	sports-fitness	public	GET	https://racinghub.net/api/v1/docs#/	Formula 1 historical data and statistics
+pub-sport-list-data	sports-fitness	public	GET	https://developers.decathlon.com/products/sports	List of and resources related to sports
+pub-sport-places	sports-fitness	public	GET	https://developers.decathlon.com/products/sport-places	Crowd-source sports places around the world
+pub-sportscore	sports-fitness	public	GET	https://sportscore.com/developers/	Live scores, fixtures, standings and stats for football, basketball, cricket and tennis
+pub-squiggle	sports-fitness	public	GET	https://api.squiggle.com.au	Fixtures, results and predictions for Australian Football League matches
+pub-suredbits	sports-fitness	public	GET	https://suredbits.com/api/	Query sports data, including teams, players, games, scores and statistics
+pub-touchline-wire	sports-fitness	public	GET	https://touchlinewire.com/docs	Premier League predicted starting lineups, tactics, injuries, and standings
+pub-tourneyradar	sports-fitness	public	GET	https://tourneyradar-api.vercel.app	Upcoming chess tournaments from 140+ national federations worldwide
+pub-whenstherace	sports-fitness	public	GET	https://whenstherace.com/f1-schedule-json/	F1 season schedule with UTC session start times as JSON, RSS and iCal
+pub-addressmock	test-data	public	GET	https://addressmock.com/api	Random US, Hong Kong and Cape Verde addresses with matched city, state and ZIP
+pub-bacon-ipsum	test-data	public	GET	https://baconipsum.com/json-api/	A Meatier Lorem Ipsum Generator
+pub-devseed	test-data	public	GET	https://www.devseedapi.com/	Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation
+pub-dicebear-avatars	test-data	public	GET	https://avatars.dicebear.com/	Generate random pixel-art avatars
+pub-dummyjson	test-data	public	GET	https://dummyjson.com/	Fake REST API with products, users, posts, comments, todos and more
+pub-english-random-words	test-data	public	GET	https://random-words-api.vercel.app/word	Generate English Random Words with Pronunciation
+pub-fakerapi	test-data	public	GET	https://fakerapi.it/en	APIs collection to get fake data
+pub-fakestoreapi	test-data	public	GET	https://fakestoreapi.com/	Fake store rest API for your e-commerce or shopping website prototype
+pub-flaky	test-data	public	GET	https://flakyapi.dev	Fake REST API with chaos controls: force any status code, add latency, or a failure rate
+pub-hello-world	test-data	public	GET	https://vorodev.com/api/helloworld	Multi-language "Hello World" greetings in JSON with typographic variants
+pub-itsthisforthat	test-data	public	GET	https://itsthisforthat.com/api.php	Generate Random startup ideas
+pub-loremfile	test-data	public	GET	https://loremfile.dev/docs/manifest	Hotlinkable CC0 sample files in 78 formats, each with a SHA-256 in a JSON manifest
+pub-loripsum	test-data	public	GET	http://loripsum.net/	The "lorem ipsum" generator that doesn't suck
+pub-metaphorsum	test-data	public	GET	http://metaphorpsum.com/	Generate demo paragraphs giving number of words and sentences
+pub-narkis-avatars	test-data	public	GET	https://narkis.ai/developers/avatars	Seedable placeholder avatars: realistic AI faces of people who don't exist, any size
+pub-novafortix-dev	test-data	public	GET	https://public-dev-apis.surge.sh	Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes
+pub-quickmocker	test-data	public	GET	https://quickmocker.com	API mocking tool to generate contextual, fake or random data
+pub-random-data	test-data	public	GET	https://random-data-api.com	Random data generator
+pub-randomuser	test-data	public	GET	https://randomuser.me	Generates and list user data
+pub-restful-api	test-data	public	GET	https://restful-api.dev	Fake REST API for testing and prototyping with CRUD endpoints
+pub-robohash	test-data	public	GET	https://robohash.org/	Generate random robot/alien avatars
+pub-sampuli	test-data	public	GET	https://sampuli.site/api	Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses
+pub-spanish-random-names	test-data	public	GET	https://random-names-api.herokuapp.com/public	Generate spanish names (with gender) randomly
+pub-spanish-random-words	test-data	public	GET	https://palabras-aleatorias-public-api.herokuapp.com	Generate spanish words randomly
+pub-supercrontab-mock-endpoi	test-data	public	GET	https://supercrontab.com/mock	Mock endpoints in 8 formats, each returning any of 14 HTTP status codes
+pub-testingapis	test-data	public	GET	https://testingapis.com/docs/	Free fake REST API with products, posts, todos, any HTTP status code and request echo
+pub-this-person-does-not-exi	test-data	public	GET	https://thispersondoesnotexist.com	Generates real-life faces of people who do not exist
+pub-toolcarton	test-data	public	GET	https://testimonialapi.toolcarton.com/	Generate random testimonial data
+pub-totalshiftleft-sandbox	test-data	public	GET	https://demo.totalshiftleft.ai/	Free multi-protocol sandbox: REST, GraphQL & SOAP with OAuth2/JWT auth and OpenAPI 3.0 spec
+pub-uuid-generator	test-data	public	GET	https://www.uuidtools.com/docs	Generate UUIDs
+pub-waldrand-avatar	test-data	public	GET	https://avatar.waldrand.dev	Deterministic SVG/PNG/WebP avatars from any string, four styles
+pub-what-the-commit	test-data	public	GET	http://whatthecommit.com/index.txt	Random commit message generator
+pub-yes-no	test-data	public	GET	https://yesno.wtf/api	Generate yes or no randomly
+pub-libretranslate	text-analysis	public	GET	https://libretranslate.com/docs	Translation tool with 17 available languages
+pub-slopcheck	text-analysis	public	GET	https://slopcheck.io/developers	Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key
+pub-postalpincode	tracking	public	GET	http://www.postalpincode.in/Api-Details	API for getting Pincode details in India
+pub-postmon	tracking	public	GET	http://postmon.com.br	An API to query Brazilian ZIP codes and orders easily, quickly and free
+pub-whatpulse	tracking	public	GET	https://developer.whatpulse.org/#web-api	Small application that measures your keyboard/mouse usage
+pub-ads-b-exchange	transportation	public	GET	https://www.adsbexchange.com/data/	Access real-time and historical data of any and all airborne aircraft
+pub-airportmiles	transportation	public	GET	https://airportmiles.com/api	Airport codes, distances, routes and passenger numbers as static JSON files
+pub-airportsapi	transportation	public	GET	https://airport-web.appspot.com/api/docs/	Get name and website-URL for airports by ICAO code
+pub-apimetro	transportation	public	GET	https://apimetro.dev/swagger/index.html	Geospatial data for Mexico City public transport system (Metro, Metrobús, Cablebús, RTP, etc.)
+pub-arcnautical	transportation	public	GET	https://arcnautical.com/developers/	Screen any ship by IMO for OFAC/EU/UN/UK sanctions, ownership opacity and a vetting grade
+pub-aviation-safety-data	transportation	public	GET	https://himaxym.com/developers	164,068 aircraft accident narratives from 128 official investigation authorities, plus FAA data
+pub-aviationapi	transportation	public	GET	https://docs.aviationapi.com	FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather
+pub-bc-ferries	transportation	public	GET	https://www.bcferriesapi.ca	Sailing times and capacities for BC Ferries
+pub-can-i-enter	transportation	public	GET	https://canienter.com	Visa and entry requirements for 199 passports, cited to official sources, verified daily
+pub-cdl-waypoint	transportation	public	GET	https://cdldotguide.com/developers/	US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON
+pub-chargealong	transportation	public	GET	https://chargealong.io/docs/	EV charging sites in AU, NZ, US, UK and Canada, with nearby search and trip planning
+pub-community-transit	transportation	public	GET	https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints	Transitland API
+pub-connectmeguru	transportation	public	GET	https://www.connectmeguru.com/api/mcp	Search and purchase prepaid travel eSIM data plans across 190+ countries
+pub-gtfs-scorecard	transportation	public	GET	https://github.com/ChelseaKR/gtfs-scorecard/blob/main/docs/api.md	Data-quality grades and prioritized fixes for 2,400+ public transit GTFS feed records
+pub-haulierscope	transportation	public	GET	https://haulierscope.co.uk/developers	Great Britain goods vehicle and PSV operator licences, change history and public inquiries
+pub-icelandic-apis	transportation	public	GET	http://docs.apis.is/	Open APIs that deliver services in or regarding Iceland
+pub-india-ev-charging-statio	transportation	public	GET	https://ev-charging-stations-api.vercel.app/docs	Directory of public EV charging stations across India with connector and power specs
+pub-livetrafficcam	transportation	public	GET	https://bzsasson.github.io/traffic-camera-sources/api.html	Live US state DOT traffic cameras with verified live status and measured uptime
+pub-metro-lisboa	transportation	public	GET	http://app.metrolisboa.pt/status/getLinhas.php	Delays in subway lines
+pub-opensky-network	transportation	public	GET	https://openskynetwork.github.io/opensky-api/	Free real-time ADS-B aviation data
+pub-openvan	transportation	public	GET	https://openvan.camp/docs	Fuel prices for 121 countries, food cost index & vanlife weather scores for RV travel
+pub-pumperly	transportation	public	GET	https://geiserx.github.io/Pumperly/reference/api/	Fuel prices and EV chargers near a point, in a map area or along a route, as GeoJSON
+pub-railworks	transportation	public	GET	https://railworks.paddez.com/docs	Irish Rail planned engineering works: affected stations, DART closures, change log and ICS feeds
+pub-refuge-restrooms	transportation	public	GET	https://www.refugerestrooms.org/api/docs/#!/restrooms	Provides safe restroom access for transgender, intersex and gender nonconforming individuals
+pub-routeanyday	transportation	public	GET	https://routeanyday.com/v1/openapi.json	Live flight, hotel, Airbnb, tour and city/airport search with OpenAPI 3.1 schema
+pub-rush-hour-planner	transportation	public	GET	https://rushhourplanner.com/openapi.json	Hourly drive-time forecast and best departure for road routes in the US, UK and Canada
+pub-smklog	transportation	public	GET	https://smklog.com/openapi.json	Live parcel shipping rates and labels from a plain-words item description
+pub-sscc-pro-vision	transportation	public	GET	https://pormenores.net/sscc/sscc-api-guide.html	GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction
+pub-strait-of-hormuz-ship-mo	transportation	public	GET	https://hormuz.data-tracking.net/llms.txt	Live AIS vessel traffic, crossings and oil flow through the Strait of Hormuz
+pub-the-dwell	transportation	public	GET	https://the-dwell.com/api	US port congestion: vessels waiting, container and rail dwell, port volumes and imports
+pub-tieredtravel	transportation	public	GET	https://tieredtravel.com/api-docs	Daily travel costs at budget, mid-range and luxury for 100 cities, plus walking routes
+pub-transitland	transportation	public	GET	https://www.transit.land/documentation/datastore/api-endpoints.html	Transit Aggregation
+pub-transitradar	transportation	public	GET	https://transitradar.co.uk/scalar/	Live GB train and bus departures, train positions, journey planning and a daily punctuality archive
+pub-transport-for-atlanta-us	transportation	public	GET	http://www.itsmarta.com/app-developer-resources.aspx	Marta
+pub-transport-for-auckland-n	transportation	public	GET	https://dev-portal.at.govt.nz/	Auckland Transport
+pub-transport-for-belgium	transportation	public	GET	https://docs.irail.be/	The iRail API is a third-party API for Belgian public transport by train
+pub-transport-for-berlin-ger	transportation	public	GET	https://github.com/derhuerst/vbb-rest/blob/3/docs/index.md	Third-party VBB API
+pub-transport-for-budapest-h	transportation	public	GET	https://bkkfutar.docs.apiary.io	Budapest public transport API
+pub-transport-for-czech-repu	transportation	public	GET	https://www.chaps.cz/eng/products/idos-internet	Czech transport API
+pub-transport-for-denver-us	transportation	public	GET	http://www.rtd-denver.com/gtfs-developer-guide.shtml	RTD
+pub-transport-for-finland	transportation	public	GET	https://digitransit.fi/en/developers/ 	Finnish transport API
+pub-transport-for-grenoble-f	transportation	public	GET	https://www.mobilites-m.fr/pages/opendata/OpenDataApi.html	Grenoble public transport
+pub-transport-for-hessen-ger	transportation	public	GET	https://opendata.rmv.de/site/start.html	RMV API (Public Transport in Hessen)
+pub-transport-for-los-angele	transportation	public	GET	https://developer.metro.net/api/	Data about positions of Metro vehicles in real time and travel their routes
+pub-transport-for-norway	transportation	public	GET	https://developer.entur.org/	Transport APIs and dataset for Norway
+pub-transport-for-paris-fran	transportation	public	GET	http://data.ratp.fr/api/v1/console/datasets/1.0/search/	RATP Open Data API
+pub-transport-for-philadelph	transportation	public	GET	http://www3.septa.org/hackathon/	SEPTA APIs
+pub-transport-for-spain	transportation	public	GET	https://data.renfe.com/api/1/util/snippet/api_info.html?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a	Public trains of Spain
+pub-transport-for-switzerlan	transportation	public	GET	https://transport.opendata.ch/	Swiss public transport API
+pub-transport-for-the-nether	transportation	public	GET	https://github.com/skywave/KV78Turbo-OVAPI/wiki	OVAPI, country-wide public transport
+pub-transport-for-toronto-ca	transportation	public	GET	https://myttc.ca/developers	TTC
+pub-transport-for-united-sta	transportation	public	GET	https://retro.umoiq.com/xmlFeedDocs/NextBusXMLFeed.pdf	NextBus API
+pub-transport-rest	transportation	public	GET	https://transport.rest	Community maintained, developer-friendly public transport API
+pub-vakaymood	transportation	public	GET	https://vakaymood.com/developers	Live timeshare resort rental inventory: stay dates, nightly rates, resort fees and booking URLs
+pub-velib-metropolis-paris-f	transportation	public	GET	https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole	Velib Open Data API
+pub-1pt	url-shorteners	public	GET	https://github.com/1pt-co/api/blob/main/README.md	A simple URL shortener
+pub-cleanuri	url-shorteners	public	GET	https://cleanuri.com/docs	URL shortener service
+pub-drivet-url-shortener	url-shorteners	public	GET	https://wiki.drivet.xyz/en/url-shortener/add-links	Shorten a long URL easily and fast
+pub-free-url-shortener	url-shorteners	public	GET	https://ulvis.net/developer.html	Free URL Shortener offers a powerful API to interact with other sites
+pub-git-io	url-shorteners	public	GET	https://github.blog/2011-11-10-git-io-github-url-shortener/	Git.io URL shortener
+pub-gotiny	url-shorteners	public	GET	https://github.com/robvanbakel/gotiny-api	A lightweight URL shortener, focused on ease-of-use for the developer and end-user
+pub-mgnet-me	url-shorteners	public	GET	http://mgnet.me/api.html	Torrent URL shorten API
+pub-owo	url-shorteners	public	GET	https://owo.vc/	A simple link obfuscator/shortener
+pub-short-link	url-shorteners	public	GET	https://github.com/FayasNoushad/Short-Link-API	Short URLs support so many domains
+pub-shrtcode	url-shorteners	public	GET	https://shrtco.de/docs	URl Shortener with multiple Domains
+pub-auto-body-shop-directory	vehicle	public	GET	https://autobodyshopnear.com/developers/body-shop-api	Find auto body shops by ZIP code, city, location, or profile
+pub-bike-reliability	vehicle	public	GET	https://bikereliability.co.uk/developers	UK motorcycle reliability ranked by first-time MOT pass rates
+pub-boltpatternhq	vehicle	public	GET	https://boltpatternhq.com/mcp/	Vehicle wheel fitment, bolt pattern (PCD), offset, and center bore specifications
+pub-brazilian-license-plate-	vehicle	public	GET	https://placas.caldeiralab.dev.br/docs	Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings
+pub-brazilian-vehicles-and-p	vehicle	public	GET	https://deividfortuna.github.io/fipe/	Vehicles information from Fundação Instituto de Pesquisas Econômicas - Fipe
+pub-census-ev	vehicle	public	GET	https://censusev.com/api/v1	Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history
+pub-fueleconomy	vehicle	public	GET	https://www.fueleconomy.gov/feg/ws/index.shtml	US EPA fuel economy data by year, make and model
+pub-getfreecarcheck	vehicle	public	GET	https://getfreecarcheck.co.uk/developers/docs	UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests
+pub-motor-yearbook	vehicle	public	GET	https://motoryearbook.com/developers	Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs
+pub-nhtsa	vehicle	public	GET	https://vpic.nhtsa.dot.gov/api/	NHTSA Product Information Catalog and Vehicle Listing
+pub-nhtsa-edge-vin-decoder	vehicle	public	GET	https://data.ai-kit.net	Decode US VINs offline from the NHTSA vPIC dataset, served from edge locations
+pub-problemsbyvin	vehicle	public	GET	https://problemsbyvin.com/data/	Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year
+pub-revvedupcars	vehicle	public	GET	https://revvedupcars.com/developers	Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked
+pub-transparentcars	vehicle	public	GET	https://transparent.pt/en/api	Fair-price valuation and yearly road tax (IUC) for used cars in Portugal
+pub-wheelwise	vehicle	public	GET	https://cars.limoja.ai/api/search?q=BMW&limit=1	UK used-car listings with fair-price grade, 36-month resale forecast and monthly cost per advert
+pub-an-api-of-ice-and-fire	video	public	GET	https://anapioficeandfire.com/	Game Of Thrones API
+pub-bob-s-burgers	video	public	GET	https://bobs-burgers-api-ui.herokuapp.com	Bob's Burgers API
+pub-breaking-bad	video	public	GET	https://breakingbadapi.com/documentation	Breaking Bad API
+pub-breaking-bad-quotes	video	public	GET	https://github.com/shevabam/breaking-bad-quotes	Some Breaking Bad quotes
+pub-catalogopolis	video	public	GET	https://api.catalogopolis.xyz/docs/	Doctor Who API
+pub-catch-the-show	video	public	GET	https://catchtheshow.herokuapp.com/api/documentation	REST API for next-episode.net
+pub-czech-television	video	public	GET	http://www.ceskatelevize.cz/xml/tv-program/	TV programme of Czech TV
+pub-dune	video	public	GET	https://github.com/ywalia01/dune-api	A simple API which provides you with book, character, movie and quotes JSON data
+pub-final-space	video	public	GET	https://finalspaceapi.com/docs/	Final Space API
+pub-galaxy-movies	video	public	GET	https://galaxymovies.app/api/streaming-changes?provider=netflix	Daily arrivals and departures per US streaming service
+pub-game-of-thrones-quotes	video	public	GET	https://gameofthronesquotes.xyz/	Some Game of Thrones quotes
+pub-harry-potter-charactes	video	public	GET	https://hp-api.herokuapp.com/	Harry Potter Characters Data with with imagery
+pub-imdbot	video	public	GET	https://github.com/SpEcHiDe/IMDbOT	Unofficial IMDb Movie / Series Information
+pub-lucifer-quotes	video	public	GET	https://github.com/shadowoff09/lucifer-quotes	Returns Lucifer quotes
+pub-mcu-countdown	video	public	GET	https://github.com/DiljotSG/MCU-Countdown	A Countdown to the next MCU Film
+pub-motivational-quotes	video	public	GET	https://nodejs-quoteapp.herokuapp.com/	Random Motivational Quotes
+pub-movie-quote	video	public	GET	https://github.com/F4R4N/movie-quote/	Random Movie and Series Quotes
+pub-owen-wilson-wow	video	public	GET	https://owen-wilson-wow-api.herokuapp.com	API for actor Owen Wilson's "wow" exclamations in movies
+pub-ron-swanson-quotes	video	public	GET	https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api	Television
+pub-stapi	video	public	GET	http://stapi.co	Information on all things Star Trek
+pub-star-wars-images	video	public	GET	https://starwarsgallery.netlify.app/swapi-image-api/	Images for SWAPI people, planets, species, starships and vehicles by ID
+pub-stranger-things-quotes	video	public	GET	https://github.com/shadowoff09/strangerthings-quotes	Returns Stranger Things quotes
+pub-stream	video	public	GET	https://api.stream.cz/graphiql	Czech internet television, films, series and online videos for free
+pub-stromberg-quotes	video	public	GET	https://www.stromberg-api.de/	Returns Stromberg quotes and more
+pub-swapi	video	public	GET	https://swapi.dev/	All the Star Wars data you've ever wanted
+pub-swapi-graphql	video	public	GET	https://graphql.org/swapi-graphql	Star Wars GraphQL API
+pub-the-subtitle-database	video	public	GET	https://thesubtitledb.org/developer/api	Subtitles for movies and TV episodes by IMDb or TMDB id
+pub-thronesapi	video	public	GET	https://thronesapi.com/	Game Of Thrones Characters Data with imagery
+pub-tvmaze	video	public	GET	http://www.tvmaze.com/api	TV Show Data
+pub-ugcdrop	video	public	GET	https://ugcdrop.com/api	Search real UGC video clips (reactions, hooks, b-roll) by emotion, niche, age and setting
+pub-video-to-markdown	video	public	GET	https://video-to-markdown.com/api	Turn a YouTube URL into a markdown thumbnail image link
+pub-web-series-quotes-genera	video	public	GET	https://github.com/yogeshwaran01/web-series-quotes	API generates various Web Series Quote Images
+pub-7timer	weather	public	GET	http://www.7timer.info/doc.php?lang=en	Weather, especially for Astroweather
+pub-aviationweather	weather	public	GET	https://www.aviationweather.gov/dataserver	NOAA aviation weather forecasts and observations
+pub-fmi-open-data	weather	public	GET	https://en.ilmatieteenlaitos.fi/open-data	Finnish weather, sea, climate and radar observations via open WFS
+pub-hail-history	weather	public	GET	https://hail-history-noaa.netlify.app/api-docs.html	Radar-detected hail history for any US address from NOAA NEXRAD Level-III hail detections, by year
+pub-hong-kong-observatory	weather	public	GET	https://www.hko.gov.hk/en/abouthko/opendata_intro.htm	Provide weather information, earthquake information, and climate data
+pub-ipma	weather	public	GET	https://api.ipma.pt/open-data/	Portuguese weather and climate data
+pub-meltema	weather	public	GET	https://meltema.com/docs	Multi-model weather: GFS, ECMWF AIFS/IFS and a 31-member GEFS ensemble, keyless point forecasts
+pub-nasa-power	weather	public	GET	https://power.larc.nasa.gov/docs/	Global solar and weather data for energy and agriculture
+pub-noaa-co-ops	weather	public	GET	https://api.tidesandcurrents.noaa.gov/api/prod/	US coastal tides, water levels, currents and meteorological observations
+pub-odweather	weather	public	GET	http://api.oceandrivers.com/static/docs.html	Weather and weather webcams
+pub-open-meteo-ensemble	weather	public	GET	https://open-meteo.com/en/docs/ensemble-api	Weather ensemble forecasts from multiple models
+pub-opensensemap	weather	public	GET	https://api.opensensemap.org/	Data from Personal Weather Stations called senseBoxes
+pub-pirate-weather	weather	public	GET	https://pirateweather.readthedocs.io/en/latest/	Free weather API with forecast data similar to Dark Sky
+pub-rainviewer	weather	public	GET	https://www.rainviewer.com/api.html	Radar data collected from different websites across the Internet
+pub-terrace-weather	weather	public	GET	https://terrace.javiermateo.dev/swagger-ui.html	Terrace open/closed verdict for restaurants, from the weather forecast
+pub-us-weather	weather	public	GET	https://www.weather.gov/documentation/services-web-api	US National Weather Service
+pub-veabird	weather	public	GET	https://veabird.com/api/v1	Beach (sargassum, waves, hurricanes) and ski snow forecasts for 1,900+ resorts, no key
+pub-weather-api	weather	public	GET	https://github.com/robertoduessmann/weather-api	A RESTful free API to check the weather
+pub-weathertotals	weather	public	GET	https://weathertotals.com/api	Measured US snow, rain, hail and aurora totals by state and city
+pub-world-time-weather	weather	public	GET	https://worldtimeweather.com/api.html	Current weather, local time, UTC offset and DST rules for 400 cities as static JSON
+pub-wttr-in	weather	public	GET	https://wttr.in/:help	Weather in your terminal, supports JSON output

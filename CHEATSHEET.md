@@ -1,5 +1,5 @@
 # Termux Tools, Aliases & Functions Cheatsheet
-> Auto-generated on 2026-12-24 10:43:51 by `bash-aliases.sh`
+> Auto-generated on 2026-12-24 10:49:27 by `bash-aliases.sh`
 
 ## Active Aliases (`~/.bash_aliases`)
 
@@ -672,6 +672,7 @@
 | `ga` | `"git add ."` | Git stage all |
 | `gc` | `"git commit -m"` | Git commit |
 | `gp` | `"git push"` | Git push |
+| `lw` | `"ls -lah --color=auto"` | Detailed file list shortcut |
 
 ## Custom Bash Functions (`~/.bash_aliases`)
 
