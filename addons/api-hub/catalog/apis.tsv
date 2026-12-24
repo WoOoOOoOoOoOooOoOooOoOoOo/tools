@@ -1,0 +1,28 @@
+AI & MLText Generationpollinations-textGEThttps://pollinations.ai{prompt}Free AI text completion (URL-encode prompt; e.g. Hello%20world)
+AI & MLImage Generationpollinations-imageGEThttps://pollinations.ai{prompt}Generate AI image bytes directly from text prompt
+AI & MLLLM Models Listpollinations-modelsGEThttps://pollinations.aiList available free zero-signup AI text models
+AI & MLDictionary & NLPdictionary-enGEThttps://dictionaryapi.dev{word}English definitions, phonetics, and audio pronunciations
+AI & MLLanguage Detectlibre-detectPOSThttps://fedilab.appDetect language of text (POST JSON {"q":"Привіт"})
+Developer & git GitHub Reposgh-trendingGEThttps://github.comTop starred GitHub repositories by keyword
+Developer & git NPM Registrynpm-pkgGEThttps://npmjs.org{package}/latestFetch latest NPM package metadata and version
+Developer & git PyPI Packagespypi-pkgGEThttps://pypi.org{package}/jsonFetch Python PyPI package info and release URLs
+Developer & git HTTP Echohttpbin-getGEThttps://httpbin.orgInspect request headers, origin IP, and query params
+Developer & git UUID Generatoruuid-v4GEThttps://uuidtools.comGenerate cryptographically random UUIDv4 strings
+Network & GeoPublic IPv4ipifyGEThttps://ipify.orgReturn current public IPv4 address in JSON
+Network & GeoIP Geolocationip-apiGEThttp://ip-api.com{ip}City, ISP, ASN, and timezone for any IP (leave blank for self)
+Network & GeoDNS Lookupcloudflare-dohGEThttps://cloudflare-dns.comDNS-over-HTTPS A-record lookup (Accept: application/dns-json)
+Network & GeoCountry Datarest-countriesGEThttps://restcountries.comCountry population, currencies, borders, and languages
+Weather & SpaceLive Weatherwttr-jsonGEThttps://wttr.inFull JSON weather forecast for Kyiv or any city
+Weather & SpaceOpen-Meteoopen-meteoGEThttps://open-meteo.comHigh-precision hourly & current weather without API key
+Weather & SpaceISS Locationiss-nowGEThttp://open-notify.orgReal-time latitude and longitude of the International Space Station
+Weather & SpaceSpaceX Launchesspacex-latestGEThttps://spacexdata.comLatest SpaceX mission telemetry, rocket, and webcast details
+Finance & CryptoCrypto Pricescoingecko-simpleGEThttps://coingecko.comLive BTC & ETH prices in USD and UAH
+Finance & CryptoExchange Ratesfrankfurter-fxGEThttps://frankfurter.appEuropean Central Bank foreign exchange rates
+Finance & CryptoBinance Tickerbinance-btcGEThttps://binance.comReal-time BTC/USDT spot price from Binance public API
+Fun & media-kitProgramming Jokesjokeapi-devGEThttps://jokeapi.devRandom clean developer joke in JSON
+Fun & media-kitRandom AdviceadviceslipGEThttps://adviceslip.comRandom life/productivity advice slip
+Fun & media-kitTrivia QuestionsopentdbGEThttps://opentdb.comMultiple-choice trivia questions across categories
+Fun & media-kitCat FactscatfactGEThttps://catfact.ninjaRandom verified cat fact
+Books & ScienceOpenLibraryopenlibrary-searchGEThttps://openlibrary.orgSearch millions of books by title, author, or ISBN
+Books & ScienceWikipedia Summarywiki-summaryGEThttps://wikipedia.orgClean JSON summary and extract for any Wikipedia article
+Books & SciencearXiv Papersarxiv-searchGEThttp://arxiv.orgSearch open-access AI and physics research papers
