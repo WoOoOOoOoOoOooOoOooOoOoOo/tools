@@ -1,5 +1,5 @@
 # Termux Tools, Aliases & Functions Cheatsheet
-> Auto-generated on 2026-12-24 13:30:00 by `bash-aliases.sh`
+> Auto-generated on 2026-12-27 13:08:31 by `bash-aliases.sh`
 
 ## Active Aliases (`~/.bash_aliases`)
 
